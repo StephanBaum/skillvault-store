@@ -1,6 +1,6 @@
 # SkillVault Studio — AI Agent Skills & Bundles Catalog
 
-> 108 production-ready, zero-vendor-lock-in AI agent skills (`SKILL.md` + deterministic Node.js/Python engines) and 20 discounted bundles for Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and ChatGPT.
+> 111 production-ready, zero-vendor-lock-in AI agent skills (`SKILL.md` + deterministic Node.js/Python engines) and 20 discounted bundles for Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and ChatGPT.
 
 - Storefront Home: https://stephanbaum.github.io/skillvault-store/
 - Live Whop Storefront (122 Paid Products): https://whop.com/brussobaum-de/products/
@@ -94,7 +94,7 @@
 - Summary: AI Draft & Pitch Deck Fact-Checker (Free), Roblox Luau Anti-Exploit Auditor, LinkedIn & Instagram Carousel Studio (PDF + PNG), Interactive Product Demo Tour…
 - Tags: viral, builders, automation, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
-### SkillVault Complete All-Access Vault (All 108 Skills) — AI Agent Skill Pack ($49.00)
+### SkillVault Complete All-Access Vault (All 111 Skills) — AI Agent Skill Pack ($49.00)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/
 - Buy Now: https://whop.com/checkout/plan_boiAdv3XEcCXl
 - Summary: Every paid & free SkillVault agent skill with dual-mode BYOK/.env runners, deterministic Node/Python scripts, and lifetime v1 updates.
@@ -142,7 +142,7 @@
 - [Academic Writing, Citation, MATLAB & Lean 4 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/academic-research-ai-skills/) — Tighten academic prose with zero citation drift, audit APA/MLA/Chicago/IEEE quotes, verify MATLAB dimensional units, build didactic thesis figures, and check Lean 4 proof rigor.
 - [Replace $600/mo in SaaS Subscriptions with One-Time $49 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/replace-saas-subscriptions/) — Stop paying monthly for SEO suites, ad spy tools, CRO agencies, and compliance checklists. Buy 103 deterministic SKILL.md workflows once and own them forever.
 
-## Individual AI Agent Skills (108)
+## Individual AI Agent Skills (111)
 
 ### Lead Audit Sniper — AI Agent Skill ($9.99)
 - Category: Sales & Lead Gen
@@ -870,33 +870,59 @@
 - URL: https://stephanbaum.github.io/skillvault-store/skills/novel-publishing-editorial-studio/
 - Buy Instant ZIP: https://whop.com/checkout/plan_9NEqIDqpNOxuO
 - Summary: Take a book from premise to KDP/EPUB with zero continuity drift. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
-- Tags: writing-content, claude-code, cursor, ai-agent-skill, skill-md
+- Tags: novel-editorial-studio, book-manuscript-auditor, kdp-epub-publishing-workflow, fiction-continuity-bible, chapter-pacing-analyzer, crutch-word-prose-audit, dialogue-ratio-checker, indie-author-book-editor
 
 ### Webpage to Native Elementor Pro JSON Template Cloner — AI Agent Skill ($12.99)
 - Category: Frontend & Web Apps
 - URL: https://stephanbaum.github.io/skillvault-store/skills/webpage-to-elementor-json-cloner/
 - Buy Instant ZIP: https://whop.com/checkout/plan_MYvfjaX6DoAsJ
 - Summary: Clone any HTML landing page into valid Elementor Pro JSON. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
-- Tags: frontend-web-apps, claude-code, cursor, ai-agent-skill, skill-md
+- Tags: html-to-elementor-json, webpage-to-elementor-cloner, elementor-flexbox-container-json, wordpress-template-importer, migrate-webflow-to-elementor, clone-landing-page-elementor, elementor-global-color-tokens, editable-elementor-json
 
 ### LLM Fine-Tuning & Eval Prompt Dataset Builder (JSONL) — AI Agent Skill ($12.99)
 - Category: LLM Ops & Testing
 - URL: https://stephanbaum.github.io/skillvault-store/skills/llm-eval-dataset-builder/
 - Buy Instant ZIP: https://whop.com/checkout/plan_viO2FMhtgbBv0
 - Summary: Build deduped, PII-free OpenAI & HF JSONL eval datasets offline. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
-- Tags: llm-ops-testing, claude-code, cursor, ai-agent-skill, skill-md
+- Tags: llm-eval-dataset-builder, sft-jsonl-dataset-curator, deduplicate-fine-tuning-data, pii-redaction-llm-dataset, train-eval-leakage-check, openai-fine-tuning-jsonl, huggingface-dataset-hygiene, golden-eval-benchmark
 
 ### Blameless SRE Incident Postmortem & Timeline Engine — AI Agent Skill ($9.99)
 - Category: DevOps & Cloud
 - URL: https://stephanbaum.github.io/skillvault-store/skills/sre-incident-postmortem-engine/
 - Buy Instant ZIP: https://whop.com/checkout/plan_IHCQKuk3CBzNw
 - Summary: Exact MTTD/MTTR, SLA burn & blameless postmortems in seconds. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
-- Tags: devops-cloud, claude-code, cursor, ai-agent-skill, skill-md
+- Tags: sre-incident-postmortem, blameless-rca-generator, mttr-mttd-sla-calculator, error-budget-burn-math, deploy-commit-correlation, outage-timeline-builder, blameless-language-linter, devops-incident-review
 
 ### Causal Timeline & Multi-Document Event Forensics Engine — AI Agent Skill ($14.99)
 - Category: Research & Analysis
 - URL: https://stephanbaum.github.io/skillvault-store/skills/causal-timeline-forensics-engine/
 - Buy Instant ZIP: https://whop.com/checkout/plan_ESKBgtckWjad4
 - Summary: Detect causal paradoxes & date conflicts across multi-doc timelines. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
-- Tags: research-analysis, claude-code, cursor, ai-agent-skill, skill-md
+- Tags: causal-timeline-forensics, multi-document-event-audit, chronological-paradox-detector, date-contradiction-checker, compliance-timeline-audit, silence-gap-detector, iso-8601-temporal-graph, forensic-chronology-builder
 
+### Multi-Asset Stock, Crypto, Gold & Forex Signal Desk — AI Agent Skill ($14.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/multi-asset-trading-signal-desk/
+- Buy Instant ZIP: https://whop.com/checkout/plan_wfHq7a28nUqBb
+- Summary: Deterministic multi-asset signals & strict invalidation levels. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: trading-investing, claude-code, cursor, ai-agent-skill, skill-md
+
+### Autonomous PR Code Reviewer & Security Gatekeeper — AI Agent Skill ($9.99)
+- Category: Code Quality & Review
+- URL: https://stephanbaum.github.io/skillvault-store/skills/autonomous-pr-code-reviewer/
+- Buy Instant ZIP: https://whop.com/checkout/plan_58qCjTw1wxC2R
+- Summary: Catch leaked keys, SQLi, XSS & silent catches before merge. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: code-quality-review, claude-code, cursor, ai-agent-skill, skill-md
+
+### DESIGN.md Brand System & WCAG Token Architect — AI Agent Skill ($9.99)
+- Category: UX & UI Design
+- URL: https://stephanbaum.github.io/skillvault-store/skills/design-md-brand-system-architect/
+- Buy Instant ZIP: https://whop.com/checkout/plan_UInBeJgU11EeH
+- Summary: Generate WCAG-verified DESIGN.md brand systems for AI agents. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: ux-ui-design, claude-code, cursor, ai-agent-skill, skill-md
+
+
+## Free Live Interactive Browser Tools (Zero Setup)
+- [Free Live 5-Pillar SEO & AI Search (GEO) HTML Auditor](https://stephanbaum.github.io/skillvault-store/tools/seo-geo-auditor/) — Paste any webpage HTML for an instant 0-100 SEO & AI Search (GEO) score: checks meta tags, canonicals, JSON-LD syntax, AI bot blockers, and FAQPage/AEO readiness in your browser.
+- [Free Live HTML to Elementor Pro Flexbox JSON Converter](https://stephanbaum.github.io/skillvault-store/tools/elementor-json-cloner/) — Convert any HTML landing page into valid Elementor Pro 0.4 Flexbox Container JSON directly in your browser. Extracts hex colors, font families, headings, images, and CTA buttons.
+- [Free Live SRE Incident MTTR, SLA Budget Burn & Blameless Linter](https://stephanbaum.github.io/skillvault-store/tools/sre-postmortem-calculator/) — Calculate exact MTTD, MTTA, MTTR, and monthly 99.9% / 99.99% SLA error-budget burn percentage while linting incident notes for blamey language — instant Markdown postmortem.

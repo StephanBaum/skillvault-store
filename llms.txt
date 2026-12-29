@@ -1,6 +1,6 @@
 # SkillVault Studio — AI Agent Skills & Bundles Catalog
 
-> 108 production-ready, zero-vendor-lock-in AI agent skills (`SKILL.md` + deterministic Node.js/Python engines) and 20 discounted bundles for Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and ChatGPT.
+> 111 production-ready, zero-vendor-lock-in AI agent skills (`SKILL.md` + deterministic Node.js/Python engines) and 20 discounted bundles for Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and ChatGPT.
 
 - Storefront Home: https://stephanbaum.github.io/skillvault-store/
 - Live Whop Storefront (122 Paid Products): https://whop.com/brussobaum-de/products/
@@ -24,7 +24,7 @@
 - [Wealth Legends Complete Vault — 9 Advisors + Board (10 Skills)](https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-complete-9-pack/) — $24.99 — Buy: https://whop.com/checkout/plan_YTemyGFUFTFDg
 - [Viral Creator, Video & Sponsorship Pack (5 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/viral-creator-media-pack/) — $12.99 — Buy: https://whop.com/checkout/plan_UenG8WikNOXz9
 - [Viral Builders, Roblox, Carousels & n8n Pack (5 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/viral-builders-automation-pack/) — $14.99 — Buy: https://whop.com/checkout/plan_MyuHf2e8cI2mo
-- [SkillVault Complete All-Access Vault (All 108 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/) — $49.00 — Buy: https://whop.com/checkout/plan_boiAdv3XEcCXl
+- [SkillVault Complete All-Access Vault (All 111 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/) — $49.00 — Buy: https://whop.com/checkout/plan_boiAdv3XEcCXl
 - [Pro Engineering, Editorial & AI Ops 5-Pack (5-in-1) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/high-ticket-pro-workflows-pack/) — $29.99 — Buy: https://whop.com/checkout/plan_IJP3wHeXY4WOU
 - [Blood Lang Systems, Security & Verify Suite (3-in-1) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/blood-lang-systems-pack/) — $14.99 — Buy: https://whop.com/checkout/plan_RDbLKnj93lZJc
 - [Academic Writing & Evidence Suite (5-in-1) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/academic-writing-evidence-pack/) — $16.99 — Buy: https://whop.com/checkout/plan_8QqnYKn27egRe
@@ -34,7 +34,7 @@
 ## High-Intent Guides & Category Pages
 
 - [Best Claude Code Skills (2026) — 103 Production SKILL.md Workflows](https://stephanbaum.github.io/skillvault-store/best-claude-code-skills/) — 12 curated skills
-- [Best Cursor AI Agent Skills — Deterministic Local Scripts & Zero Lock-In](https://stephanbaum.github.io/skillvault-store/best-cursor-agent-skills/) — 18 curated skills
+- [Best Cursor AI Agent Skills — Deterministic Local Scripts & Zero Lock-In](https://stephanbaum.github.io/skillvault-store/best-cursor-agent-skills/) — 19 curated skills
 - [Meta Ads AI Agent Skills — Competitor Spy, ROAS Audit & Policy Pre-Flight](https://stephanbaum.github.io/skillvault-store/meta-ads-ai-agent-skills/) — 9 curated skills
 - [SEO & AI Search (GEO) Agent Skills — ChatGPT Citations & AI Overview Gaps](https://stephanbaum.github.io/skillvault-store/seo-geo-ai-search-skills/) — 7 curated skills
 - [DevOps, Security & Formal Verification AI Skills — Stripe, Supabase, TLA+, SOC 2](https://stephanbaum.github.io/skillvault-store/devops-security-ai-skills/) — 13 curated skills
@@ -42,7 +42,7 @@
 - [Academic Writing, Citation, MATLAB & Lean 4 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/academic-research-ai-skills/) — 12 curated skills
 - [Replace $600/mo in SaaS Subscriptions with One-Time $49 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/replace-saas-subscriptions/) — 9 curated skills
 
-## Individual AI Agent Skills (108)
+## Individual AI Agent Skills (111)
 
 - [Lead Audit Sniper — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/lead-audit-sniper/) (Sales & Lead Gen, $9.99) — Buy: https://whop.com/checkout/plan_i2Xmh4oyC2J8C
 - [Value Equation Offer Architecture & CLOSER Sales OS — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/hormozi-sales-playbook/) (Sales & Lead Gen, $4.99) — Buy: https://whop.com/checkout/plan_up7E9JeMGfsTw
@@ -152,3 +152,11 @@
 - [LLM Fine-Tuning & Eval Prompt Dataset Builder (JSONL) — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/llm-eval-dataset-builder/) (LLM Ops & Testing, $12.99) — Buy: https://whop.com/checkout/plan_viO2FMhtgbBv0
 - [Blameless SRE Incident Postmortem & Timeline Engine — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/sre-incident-postmortem-engine/) (DevOps & Cloud, $9.99) — Buy: https://whop.com/checkout/plan_IHCQKuk3CBzNw
 - [Causal Timeline & Multi-Document Event Forensics Engine — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/causal-timeline-forensics-engine/) (Research & Analysis, $14.99) — Buy: https://whop.com/checkout/plan_ESKBgtckWjad4
+- [Multi-Asset Stock, Crypto, Gold & Forex Signal Desk — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/multi-asset-trading-signal-desk/) (Trading & Investing, $14.99) — Buy: https://whop.com/checkout/plan_wfHq7a28nUqBb
+- [Autonomous PR Code Reviewer & Security Gatekeeper — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/autonomous-pr-code-reviewer/) (Code Quality & Review, $9.99) — Buy: https://whop.com/checkout/plan_58qCjTw1wxC2R
+- [DESIGN.md Brand System & WCAG Token Architect — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/design-md-brand-system-architect/) (UX & UI Design, $9.99) — Buy: https://whop.com/checkout/plan_UInBeJgU11EeH
+
+## Free Live Interactive Browser Tools (Zero Setup)
+- [Free Live 5-Pillar SEO & AI Search (GEO) HTML Auditor](https://stephanbaum.github.io/skillvault-store/tools/seo-geo-auditor/) — Paste any webpage HTML for an instant 0-100 SEO & AI Search (GEO) score: checks meta tags, canonicals, JSON-LD syntax, AI bot blockers, and FAQPage/AEO readiness in your browser.
+- [Free Live HTML to Elementor Pro Flexbox JSON Converter](https://stephanbaum.github.io/skillvault-store/tools/elementor-json-cloner/) — Convert any HTML landing page into valid Elementor Pro 0.4 Flexbox Container JSON directly in your browser. Extracts hex colors, font families, headings, images, and CTA buttons.
+- [Free Live SRE Incident MTTR, SLA Budget Burn & Blameless Linter](https://stephanbaum.github.io/skillvault-store/tools/sre-postmortem-calculator/) — Calculate exact MTTD, MTTA, MTTR, and monthly 99.9% / 99.99% SLA error-budget burn percentage while linting incident notes for blamey language — instant Markdown postmortem.
