@@ -1,0 +1,861 @@
+# SkillVault Studio — AI Agent Skills & Bundles Catalog
+
+> 103 production-ready, zero-vendor-lock-in AI agent skills (`SKILL.md` + deterministic Node.js/Python engines) and 19 discounted bundles for Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and ChatGPT.
+
+- Storefront Home: https://stephanbaum.github.io/skillvault-store/
+- Live Whop Storefront (122 Paid Products): https://whop.com/brussobaum-de/products/
+- Live MCP Market Storefront (3 Paid Mega-Suites: $49 / $29 / $29): https://mcpmarket.com/sellers/toptier
+- Open-Source MIT Starter CLI (18 skills): https://github.com/StephanBaum/skillvault-free-skills (`npx skills add StephanBaum/skillvault-free-skills`)
+- Complete Machine-Readable Catalog: https://stephanbaum.github.io/skillvault-store/llms-full.txt
+
+## Discounted Bundles (19)
+
+### Agency Growth & High-Ticket Sales Pack (6 Skills) — AI Agent Skill Pack ($14.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/agency-growth-pack/
+- Buy Now: https://whop.com/checkout/plan_wia6MuVpUFaMb
+- Summary: Find weak prospect websites, spy on Meta ads, uncover SEO/AI Overview gaps, close high-ticket retainers, spin up ad creatives, and mine Reddit/SERP niches.
+- Tags: agency, growth, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Executive Ops, Legal, Strategy & Compliance Pack (6 Skills) ($14.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/executive-ops-pack/
+- Buy Now: https://whop.com/checkout/plan_jPnrEkh9usRE3
+- Summary: Automate SOC 2 CC6-CC9 evidence packets, EU/US KYB registry checks, Vaquill US statutory & contract redlines, MECE/SCQA executive strategy trees, corporate…
+- Tags: executive, ops, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Creator, 3D & E-Commerce Studio Pack (4 Skills) — AI Agent Skill Pack ($12.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/creator-ecom-studio-pack/
+- Buy Now: https://whop.com/checkout/plan_AEOKzHQYRmt59
+- Summary: Product URL to UGC ad kits, concept-to-GLB 3D web assets, multilingual voice dubbing, and Amazon/DTC price-band spy.
+- Tags: creator, ecom, studio, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Famous YouTuber & Creator Titans AAA Pack (7 Skills) — AI Agent Skill Pack ($14.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/creator-titans-pack/
+- Buy Now: https://whop.com/checkout/plan_Pi8dB1xzt7W1b
+- Summary: Chris Do Value Pricing, Huberman Lab Protocol, MrBeast Retention Handbook, MKBHD Critique & Tokens, Dan Koe Flywheel, Greg Isenberg ACP, and Hormozi $100M…
+- Tags: creator, titans, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Meta Ads Full-Stack Mastery Pack (9 Skills) — AI Agent Skill Pack ($14.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/meta-ads-mastery-pack/
+- Buy Now: https://whop.com/checkout/plan_3SbVSrWM4dE93
+- Summary: Complete Meta Ads operating suite: Competitor Spy, Policy Pre-Flight, Funnel Teardown, Video Hook Deconstructor, ROAS/Fatigue Auditor, Pixel/CAPI + UTM…
+- Tags: meta, ads, mastery, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### High-Demand Growth, Creative & Outbound Pack (4 Skills) — AI Agent Skill Pack ($9.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/growth-conversion-pack/
+- Buy Now: https://whop.com/checkout/plan_k0OTmaGgEsjTR
+- Summary: Meta Ads Agency Suite, No-API-Key Product Photo Studio, Anti-AI-Slop CRO Rewriter, and B2B Signal Cold Outreach Machine.
+- Tags: growth, conversion, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Developer Production Clinic Trio (3 Skills) — AI Agent Skill Pack ($6.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/dev-clinic-trio-pack/
+- Buy Now: https://whop.com/checkout/plan_3plggAxG0UfTW
+- Summary: Fix silent revenue leaks in Stripe Webhooks, lock down Supabase/Postgres RLS leaks, and eliminate flaky Playwright CI tests.
+- Tags: dev, clinic, trio, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Single-Tool High-Demand Snipers Pack (3 Skills) — AI Agent Skill Pack ($7.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/single-tool-snipers-pack/
+- Buy Now: https://whop.com/checkout/plan_DznJOAvRlC0T9
+- Summary: One tool, one job: ChatGPT Brand Citation & AI Share-of-Voice Auditor, Shopify Competitor Catalog Spy, and YouTube Transcript to Viral Shorts Extractor.
+- Tags: single, tool, snipers, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Iconic Founder & Copy Playbooks Vol. 2 (3 Skills) — AI Agent Skill Pack ($9.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/founder-playbooks-vol2-pack/
+- Buy Now: https://whop.com/checkout/plan_Edy8q6JGNtYFO
+- Summary: Pieter Levels MAKE 7-Day Micro-SaaS Scope Cutter, April Dunford Obviously Awesome Positioning OS, and David Ogilvy Direct-Response Copy Clinic OS.
+- Tags: founder, playbooks, vol2, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Wealth Legends Personal Finance & Investing Advisors (4 Skills) ($19.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-advisory-pack/
+- Buy Now: https://whop.com/checkout/plan_teOKHP8QsdQwL
+- Summary: Warren Buffett 20-Slot Punch Card DCF, Rich Dad Cashflow Quadrant & Rat Race Exit, The Power Law & Zero-to-One Bet Advisor, and Psychology of Money…
+- Tags: wealth, legends, advisory, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Wealth Legends Finance & Strategy Advisors Vol. 2 (5 Skills) ($22.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-vol2-pack/
+- Buy Now: https://whop.com/checkout/plan_XFFBa52nllYcf
+- Summary: Ray Dalio All-Weather & Debt Cycles, Charlie Munger Inversion & 25 Biases, Rich Life Conscious Spending OS, Naval Leverage & Equity, and Nassim Taleb…
+- Tags: wealth, legends, vol2, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Wealth Legends Complete Vault — 9 Advisors + Board (10 Skills) ($24.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-complete-9-pack/
+- Buy Now: https://whop.com/checkout/plan_YTemyGFUFTFDg
+- Summary: Complete 10-skill wealth library: Wealth Legends Board of 9 Advisors plus Buffett, Rich Dad, Power Law, Psychology of Money, Dalio, Munger, Rich Life,…
+- Tags: wealth, legends, complete, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Viral Creator, Video & Sponsorship Pack (5 Skills) — AI Agent Skill Pack ($12.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/viral-creator-media-pack/
+- Buy Now: https://whop.com/checkout/plan_UenG8WikNOXz9
+- Summary: TikTok Ad Library Spy, Kinetic 9:16 ASS Captions, Pure-Node WAV SFX Pack Studio, Self-Recording HTML5 Chart Race Video Maker, and Influencer Finder & Pitch…
+- Tags: viral, creator, media, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Viral Builders, Roblox, Carousels & n8n Pack (5 Skills) — AI Agent Skill Pack ($14.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/viral-builders-automation-pack/
+- Buy Now: https://whop.com/checkout/plan_MyuHf2e8cI2mo
+- Summary: AI Draft & Pitch Deck Fact-Checker (Free), Roblox Luau Anti-Exploit Auditor, LinkedIn & Instagram Carousel Studio (PDF + PNG), Interactive Product Demo Tour…
+- Tags: viral, builders, automation, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### SkillVault Complete All-Access Vault (All 103 Skills) — AI Agent Skill Pack ($49.00)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/
+- Buy Now: https://whop.com/checkout/plan_boiAdv3XEcCXl
+- Summary: Every paid & free SkillVault agent skill with dual-mode BYOK/.env runners, deterministic Node/Python scripts, and lifetime v1 updates.
+- Tags: skillvault, all, access, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Blood Lang Systems, Security & Verify Suite (3-in-1) — AI Agent Skill Pack ($14.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/blood-lang-systems-pack/
+- Buy Now: https://whop.com/checkout/plan_RDbLKnj93lZJc
+- Summary: Complete Blood v0.0.25 engineering stack: Idiom & Rust-to-Blood Auditor (Free), Effects/Caps/Pre-Alpha Security Auditor, and Verify/Property/Deterministic…
+- Tags: blood, lang, systems, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Academic Writing & Evidence Suite (5-in-1) — AI Agent Skill Pack ($16.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/academic-writing-evidence-pack/
+- Buy Now: https://whop.com/checkout/plan_8QqnYKn27egRe
+- Summary: Complete scholarly stack: Academic Prose Clarity Editor (Free), Quote & Citation Standards Checker (Free), Primary Source Facts Researcher, Argumentation…
+- Tags: academic, writing, evidence, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Academic STEM Formulas, Thesis Visuals & Lean 4 Pack (6-in-1) ($19.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/stem-formulas-visuals-lean-pack/
+- Buy Now: https://whop.com/checkout/plan_wCzyue5G2cEis
+- Summary: MATLAB-to-LaTeX Bridge (Free), Formula Verifier & SI Unit Auditor, Didactic Chart Blueprint (Free), SVG/MATLAB/pgfplots Thesis Figure Studio, Lean 4 Claim…
+- Tags: stem, formulas, visuals, lean, pack, ai-agent-bundle, claude-code-skills, cursor-skills
+
+### Academic Writing, STEM Formulas, Figures & Lean 4 (11-in-1) ($29.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/academic-thesis-master-suite/
+- Buy Now: https://whop.com/checkout/plan_J3e4LehcMxkYf
+- Summary: All 5 academic writing & evidence skills plus all 6 STEM formula, SI unit audit, didactic SVG/MATLAB figure, sweep plot, and Lean 4 formal rigor skills.
+- Tags: academic, thesis, master, suite, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+
+## High-Intent Guides & Category Pages
+
+- [Best Claude Code Skills (2026) — 103 Production SKILL.md Workflows](https://stephanbaum.github.io/skillvault-store/best-claude-code-skills/) — Compare the best production-ready Claude Code skills for SEO, Meta Ads, Stripe/Supabase security, TLA+, academic writing & wealth strategy — with deterministic local scripts and zero subscriptions.
+- [Best Cursor AI Agent Skills — Deterministic Local Scripts & Zero Lock-In](https://stephanbaum.github.io/skillvault-store/best-cursor-agent-skills/) — Upgrade Cursor with deterministic Node.js and Python agent skills for codebase mapping, Playwright flake fixes, Supabase RLS audits, Stripe webhooks, and growth workflows.
+- [Meta Ads AI Agent Skills — Competitor Spy, ROAS Audit & Policy Pre-Flight](https://stephanbaum.github.io/skillvault-store/meta-ads-ai-agent-skills/) — Automate Facebook & Instagram ad spying, 28-rule policy compliance checks, ROAS & creative fatigue audits, CAPI/UTM checks, and client agency reports with zero monthly SaaS fees.
+- [SEO & AI Search (GEO) Agent Skills — ChatGPT Citations & AI Overview Gaps](https://stephanbaum.github.io/skillvault-store/seo-geo-ai-search-skills/) — Audit all 5 SEO + GEO pillars, detect robots.txt AI crawler blocks, reverse-engineer Google AI Overview gaps, and check ChatGPT brand citations without $129/mo suites.
+- [DevOps, Security & Formal Verification AI Skills — Stripe, Supabase, TLA+, SOC 2](https://stephanbaum.github.io/skillvault-store/devops-security-ai-skills/) — Lock down Supabase RLS leaks, audit Stripe billing webhooks, eliminate flaky Playwright tests, verify TLA+ specs, audit Blood Lang code, and collect SOC 2 evidence deterministically.
+- [Wealth Legends & Portfolio Risk AI Advisors — Buffett, Munger, Dalio, Taleb](https://stephanbaum.github.io/skillvault-store/wealth-investing-ai-advisors/) — Run disciplined investing, margin-of-safety, debt-cycle, barbell risk, and fee-drag audits modeled on Buffett, Munger, Dalio, Taleb, Lynch, Graham, Marks, Naval & Ramit.
+- [Academic Writing, Citation, MATLAB & Lean 4 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/academic-research-ai-skills/) — Tighten academic prose with zero citation drift, audit APA/MLA/Chicago/IEEE quotes, verify MATLAB dimensional units, build didactic thesis figures, and check Lean 4 proof rigor.
+- [Replace $600/mo in SaaS Subscriptions with One-Time $49 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/replace-saas-subscriptions/) — Stop paying monthly for SEO suites, ad spy tools, CRO agencies, and compliance checklists. Buy 103 deterministic SKILL.md workflows once and own them forever.
+
+## Individual AI Agent Skills (103)
+
+### Lead Audit Sniper — AI Agent Skill ($9.99)
+- Category: Sales & Lead Gen
+- URL: https://stephanbaum.github.io/skillvault-store/skills/lead-audit-sniper/
+- Buy Instant ZIP: https://whop.com/checkout/plan_i2Xmh4oyC2J8C
+- Summary: Turn 1 prompt into a verified, audit-backed B2B prospect list. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: lead-audit-sniper, local-b2b-lead-generation, agency-prospect-auditor, website-audit-cold-pitch, find-broken-local-websites, agency-outbound-leads, ranked-prospect-list, personalized-audit-email
+
+### Value Equation Offer Architecture & CLOSER Sales OS — AI Agent Skill ($4.99)
+- Category: Sales & Lead Gen
+- URL: https://stephanbaum.github.io/skillvault-store/skills/hormozi-sales-playbook/
+- Buy Instant ZIP: https://whop.com/checkout/plan_up7E9JeMGfsTw
+- Summary: The complete $100M Offers, Leads, Money Models & C.L.O.S.E.R. engine — with real math. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: hormozi-sales-playbook, 100m-offers-builder, value-equation-audit, grand-slam-offer-stack, closer-sales-script, sales-objection-handling, core-four-lead-generation, money-models-pricing
+
+### SOC 2 & ISO Evidence Collector — AI Agent Skill ($15.00)
+- Category: Security & Compliance
+- URL: https://stephanbaum.github.io/skillvault-store/skills/soc2-evidence-collector/
+- Buy Instant ZIP: https://whop.com/checkout/plan_IVEeS5YyKRNG2
+- Summary: Assemble a timestamped SOC 2 CC6–CC9 evidence packet in 3 minutes. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: soc-2-evidence-collector, iso-27001-audit-prep, compliance-control-matrix, vendor-risk-register, repo-security-evidence, soc2-readiness-audit, ci-cd-compliance-checks, startup-security-audit
+
+### Company Due-Diligence Dossier — AI Agent Skill ($15.00)
+- Category: Finance & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/due-diligence-dossier/
+- Buy Instant ZIP: https://whop.com/checkout/plan_Qnn43C2KI0z17
+- Summary: Official registry, finance, news & risk flags — compiled in 1 prompt. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: company-due-diligence, investment-risk-dossier, vendor-background-audit, executive-diligence-brief, m-a-preliminary-screening, corporate-risk-register, b2b-counterparty-check, investor-memo-generator
+
+### MECE & Pyramid Problem Structuring OS — AI Agent Skill ($9.00)
+- Category: Strategy & Consulting
+- URL: https://stephanbaum.github.io/skillvault-store/skills/mece-structuring/
+- Buy Instant ZIP: https://whop.com/checkout/plan_0HXTtowXJRot3
+- Summary: Zero gaps, zero overlaps — deterministic McKinsey MECE trees & SCQA briefs in 1 prompt. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: mece-structuring, pyramid-principle-memo, scqa-executive-brief, management-consulting-issue-tree, mckinsey-problem-solving, mutually-exclusive-collectively-, 80-20-root-cause-analysis, strategy-tree-validator
+
+### SEO & AI Overview Competitor Gap Engine — AI Agent Skill ($9.99)
+- Category: Research & SEO
+- URL: https://stephanbaum.github.io/skillvault-store/skills/seo-ai-overview-gap-engine/
+- Buy Instant ZIP: https://whop.com/checkout/plan_yweiPLiZhE1cZ
+- Summary: Find 100+ competitor SEO & AI Overview gaps for ~$0.08 — skip $129/mo suites. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: seo-competitor-gap-analysis, ai-overview-optimization, google-ai-overview-seo, keyword-gap-finder, quick-win-seo-pages, geo-citation-brief, commercial-keyword-research, outrank-seo-competitors
+
+### US Statutory Research & Commercial Contract Redline Shield — AI Agent Skill ($15.00)
+- Category: Legal & Compliance
+- URL: https://stephanbaum.github.io/skillvault-store/skills/vaquill-us-law-and-contract-shield/
+- Buy Instant ZIP: https://whop.com/checkout/plan_aBIWIIXJ8XyqM
+- Summary: Spot 16 contract traps offline ($0) + verify US statutes live with Vaquill. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: contract-redline-assistant, us-commercial-contract-review, msa-nda-risk-audit, uncapped-indemnity-check, ip-assignment-trap, auto-renewal-clause-finder, saas-agreement-redlines, contract-risk-register
+
+### Product Ad Studio — AI Agent Skill ($9.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/product-ad-studio/
+- Buy Instant ZIP: https://whop.com/checkout/plan_tKh45bMopIzKE
+- Summary: Drop any product URL. Walk away with 3 ad angles, stills, motion clips & voiceover. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: product-ad-kit-generator, url-to-video-ad-script, ecommerce-storyboard-builder, dtc-paid-social-creative, ugc-voiceover-script, tiktok-meta-ad-production, product-ad-studio, scroll-stopping-ad-angles
+
+### 3D & Spatial Web Asset Pipeline — AI Agent Skill ($9.99)
+- Category: 3D & Game Dev
+- URL: https://stephanbaum.github.io/skillvault-store/skills/meshy-3d-web-pipeline/
+- Buy Instant ZIP: https://whop.com/checkout/plan_GhUDG59gsWjpI
+- Summary: Text prompt → studio concept → Meshy 3D GLB → audited Three.js component. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: 3d-web-asset-pipeline, glb-optimization-audit, threejs-model-viewer, web-3d-performance-budget, draco-ktx2-compression, meshy-3d-workflow, interactive-3d-ecommerce, spatial-web-glb
+
+### Prediction Markets & Macro Signal Desk — AI Agent Skill ($9.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/prediction-signal-desk/
+- Buy Instant ZIP: https://whop.com/checkout/plan_W7bdaSnd36hKO
+- Summary: Cross-check live prediction market odds against breaking catalysts in 1 run. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: prediction-market-analysis, polymarket-edge-finder, kalshi-odds-calibration, quarter-kelly-sizing, macro-event-probabilities, base-rate-forecasting, prediction-market-spread-audit, catalyst-risk-brief
+
+### Multilingual Voice & Episode Repurposer — AI Agent Skill ($8.00)
+- Category: Writing & Audio
+- URL: https://stephanbaum.github.io/skillvault-store/skills/voice-dub-repurposer/
+- Buy Instant ZIP: https://whop.com/checkout/plan_HAK0h9hsV4BG0
+- Summary: 1 blog post or transcript → multilingual ElevenLabs audio, SRT captions & chapters. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: multilingual-voice-dubbing, blog-to-podcast-script, audio-episode-repurposer, translate-video-voiceover, srt-caption-generator, podcast-chapter-markers, elevenlabs-dub-manifest, localize-youtube-audio
+
+### E-Commerce Price & Defect Spy — AI Agent Skill ($9.00)
+- Category: E-Commerce Ops
+- URL: https://stephanbaum.github.io/skillvault-store/skills/amazon-pricing-spy/
+- Buy Instant ZIP: https://whop.com/checkout/plan_oclAxLROFryh2
+- Summary: Map competitor Amazon & DTC price bands and 1–3★ product defects in 1 prompt. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: amazon-pricing-spy, amazon-review-defect-miner, ecommerce-competitor-analysis, amazon-price-band-quartiles, 1-to-3-star-review-audit, private-label-product-gap, amazon-bundle-strategy, fba-margin-playbook
+
+### Reddit & SERP Opportunity Miner — AI Agent Skill ($7.00)
+- Category: Research & SEO
+- URL: https://stephanbaum.github.io/skillvault-store/skills/reddit-serp-miner/
+- Buy Instant ZIP: https://whop.com/checkout/plan_2jf5g17ORTaFs
+- Summary: Mine real Reddit & Amazon pain points—verified against weak Google SERPs. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: reddit-pain-point-miner, reddit-market-research, serp-opportunity-finder, voice-of-customer-mining, saas-complaint-clustering, switching-intent-research, content-gap-discovery, real-customer-language-copy
+
+### Payload CMS Zero-Mod Operator — AI Agent Skill ($4.99)
+- Category: APIs & Backend
+- URL: https://stephanbaum.github.io/skillvault-store/skills/payload-zero-mod-operator/
+- Buy Instant ZIP: https://whop.com/checkout/plan_zmNQ3SoiC91qh
+- Summary: Control any live Payload v2/v3 CMS from Claude Code — zero MCP plugin required. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: payload-cms-operator, payload-cms-automation, headless-cms-agent, payload-v3-rest-operator, zero-mod-payload-cms, cms-content-updates, payload-collection-manager, safe-cms-publishing
+
+### Meta Ad Library Competitor Spy — AI Agent Skill ($4.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/meta-ad-library-spy/
+- Buy Instant ZIP: https://whop.com/checkout/plan_QHVW4g4XA4rPQ
+- Summary: Free Meta Ad Spy: rank winning competitor ads by longevity & hook angle. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: meta-ad-library-spy, free-facebook-ad-spy, evergreen-competitor-ads, find-winning-meta-ads, ad-longevity-tracker, competitor-ad-swipe-file, instagram-ad-research, paid-social-spy-tool
+
+### EU & US Official Company KYB Checker — AI Agent Skill ($4.99)
+- Category: Legal & Compliance
+- URL: https://stephanbaum.github.io/skillvault-store/skills/eu-us-company-kyb-checker/
+- Buy Instant ZIP: https://whop.com/checkout/plan_VtssDDAJkyjha
+- Summary: Free EU & US KYB Check: verify registers & EU VAT before you invoice or sign. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: company-kyb-checker, eu-business-verification, us-corporate-registry-check, vendor-due-diligence, sanctions-watchlist-check, verify-company-registration, ubo-compliance-checklist, b2b-onboarding-kyb
+
+### 3-Tier Value-Based Pricing & Proposal Negotiation OS — AI Agent Skill ($4.99)
+- Category: Sales & Lead Gen
+- URL: https://stephanbaum.github.io/skillvault-store/skills/chris-do-value-pricing-os/
+- Buy Instant ZIP: https://whop.com/checkout/plan_5CXxnaPlXljl7
+- Summary: Price the Client, Not the Hour — Chris Do 3-Tier Proposals & Negotiation ($4.99). Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: chris-do-value-pricing, value-based-pricing-agency, 3-tier-proposal-template, stop-hourly-billing, design-agency-negotiation, price-objection-battlecards, discovery-call-pricing-script, creative-pricing-strategy
+
+### Circadian 90-Min Deep Focus & Caffeine Protocol OS — AI Agent Skill ($4.99)
+- Category: Productivity
+- URL: https://stephanbaum.github.io/skillvault-store/skills/huberman-circadian-focus-os/
+- Buy Instant ZIP: https://whop.com/checkout/plan_qdD5B7PHV9J2S
+- Summary: Fix Energy Crashes with Huberman Lab Routines + .ICS Calendar Export ($4.99). Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: huberman-focus-protocol, circadian-rhythm-schedule, 90-minute-deep-work, caffeine-half-life-calculator, fix-2pm-energy-crash, morning-sunlight-routine, sleep-latency-protocol, ics-focus-calendar
+
+### YouTube Retention, Pacing & CTR Packaging OS — AI Agent Skill ($4.99)
+- Category: Image & Video
+- URL: https://stephanbaum.github.io/skillvault-store/skills/mrbeast-retention-packaging-os/
+- Buy Instant ZIP: https://whop.com/checkout/plan_796MZ5t554MZY
+- Summary: Engineer Viral Retention Curves & Mobile CTR Using the MrBeast Handbook ($4.99). Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: mrbeast-retention-handbook, youtube-title-optimization, youtube-thumbnail-glance-test, minute-1-retention-fix, youtube-ctr-scorecard, video-pacing-beats, viral-youtube-packaging, reduce-intro-drop-off
+
+### Zero-Hype Product Critique & Minimalist Matte UI OS — AI Agent Skill ($4.99)
+- Category: Branding & Design
+- URL: https://stephanbaum.github.io/skillvault-store/skills/mkbhd-product-critique-aesthetic-os/
+- Buy Instant ZIP: https://whop.com/checkout/plan_DMQ4GcuZqR4x5
+- Summary: MKBHD 5-Stage Product Critiques, B-Roll Shotlists & Matte-Crimson CSS Tokens ($4.99). Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: mkbhd-product-critique, minimalist-ui-audit, zero-hype-product-review, wcag-contrast-checker, design-system-tokens, tech-review-teardown, b-roll-shot-list, ux-friction-audit
+
+### One-Person Writer Flywheel & 1-to-7 Content OS — AI Agent Skill ($4.99)
+- Category: Writing & Content
+- URL: https://stephanbaum.github.io/skillvault-store/skills/dan-koe-writer-flywheel-os/
+- Buy Instant ZIP: https://whop.com/checkout/plan_evkKdjZK6k0Pj
+- Summary: 1 Weekly Essay -> 7 Days of Content + 2-Hour Writer System ($4.99). Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: dan-koe-writer-flywheel, 2-hour-writer-system, one-person-business-content, newsletter-to-x-threads, 7-slide-carousel-generator, anti-slop-writing-voice, content-repurposing-flywheel, solo-creator-writing-os
+
+### Audience-Community-Product (ACP) Reddit Startup OS — AI Agent Skill ($4.99)
+- Category: Business & Operations
+- URL: https://stephanbaum.github.io/skillvault-store/skills/greg-isenberg-acp-startup-os/
+- Buy Instant ZIP: https://whop.com/checkout/plan_WNQdtvNUZXEbj
+- Summary: Unbundle Reddit Pain Points & Launch with Greg Isenberg ACP ($4.99). Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: greg-isenberg-acp, unbundle-reddit-startup, audience-community-product, reddit-startup-idea-validator, micro-saas-idea-scorer, willingness-to-pay-audit, 10k-mrr-unit-economics, lean-mvp-prd-builder
+
+### Meta Ad Policy & Rejection Pre-Flight Checker — AI Agent Skill ($2.49)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/meta-ad-policy-compliance-checker/
+- Buy Instant ZIP: https://whop.com/checkout/plan_RvD9mAOFKhIvM
+- Summary: Catch Meta ad policy bans before you publish — 28-rule pre-flight linter. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: meta-ad-policy-checker, facebook-ad-rejection-fix, meta-compliance-linter, personal-attributes-meta-ads, special-ad-categories-check, prevent-disabled-ad-account, health-claims-meta-policy, ad-copy-preflight-check
+
+### Meta Ads Competitor Funnel & Offer Teardown — AI Agent Skill ($2.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/meta-ads-funnel-offer-teardown/
+- Buy Instant ZIP: https://whop.com/checkout/plan_N9HqjQ67tWi97
+- Summary: Reverse-engineer competitor Meta ad funnels, offers & message scent. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: meta-ads-funnel-teardown, competitor-landing-page-spy, ad-to-page-message-match, dtc-offer-stack-analysis, facebook-ad-funnel-audit, conversion-scent-score, competitor-offer-comparison, paid-social-cro
+
+### Meta Video Ad Hook & UGC Script Deconstructor — AI Agent Skill ($2.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/meta-video-hook-script-extractor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_xwohUhawiqwXt
+- Summary: Extract spoken Meta video ad transcripts & deconstruct 3-second hooks. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: meta-video-ad-hooks, ugc-script-generator, facebook-video-ad-analyzer, 0-to-3-second-hooks, 5-beat-ugc-framework, competitor-video-teardown, ad-creative-scripting, thumbstop-hook-bank
+
+### Meta Ads ROAS, CPA & Creative Fatigue Auditor — AI Agent Skill ($3.29)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/meta-ads-roas-fatigue-auditor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_6tWcgSQ09f7kz
+- Summary: Audit Meta Ads CSV exports for ROAS, creative fatigue & wasted spend. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: meta-ads-roas-auditor, facebook-ad-fatigue-checker, meta-ads-csv-analyzer, thumbstop-rate-audit, scale-or-kill-meta-ads, cpa-drift-detector, facebook-ads-optimization, ad-account-audit
+
+### Meta Pixel, CAPI Deduplication & UTM Auditor — AI Agent Skill ($2.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/meta-pixel-capi-utm-auditor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_b3dERoiCPXZIS
+- Summary: Debug Meta Pixel + CAPI deduplication, EMQ scores & dynamic UTMs. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: meta-pixel-auditor, facebook-capi-deduplication, event-match-quality-fix, meta-emq-score, dynamic-meta-utm-builder, server-side-tracking-audit, conversions-api-debugger, fbp-fbc-tracking-check
+
+### Meta Ads Break-Even ROAS & Scaling Budget Planner — AI Agent Skill ($2.49)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/meta-ads-profit-scaling-calculator/
+- Buy Instant ZIP: https://whop.com/checkout/plan_JYYKF8xiaQvln
+- Summary: Calculate true Meta break-even ROAS, Learning budget & 30-day scaling plan. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: break-even-roas-calculator, meta-ads-scaling-plan, max-allowable-cpa, facebook-ads-unit-economics, learning-phase-budget-calculator, dtc-profit-margin-roas, 30-day-ad-scaling-ladder, paid-media-budget-planner
+
+### Meta Static Image & Carousel Ad Creative Briefs — AI Agent Skill ($2.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/meta-static-ad-angle-builder/
+- Buy Instant ZIP: https://whop.com/checkout/plan_bqQeX60Rcr4c7
+- Summary: Generate 10 Meta static & carousel ad briefs with mobile spec linting. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: meta-static-ad-briefs, facebook-carousel-ad-ideas, us-vs-them-ad-template, notes-app-ad-copy, 125-char-mobile-fold-linter, static-ad-creative-angles, dtc-ad-designer-brief, instagram-feed-ad-copy
+
+### Meta Lead Ads Qualifier & Weekly Agency Reporter — AI Agent Skill ($3.29)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/meta-lead-ads-agency-reporter/
+- Buy Instant ZIP: https://whop.com/checkout/plan_KXnMVFvmyFLlJ
+- Summary: Reconcile Meta Lead Ads to CRM bookings & ship weekly agency reports. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: meta-lead-ads-reporter, weekly-agency-client-report, facebook-lead-quality-fix, instant-form-qualifier, cost-per-booked-call-tracker, wow-cpl-summary, lead-gen-agency-reporting, meta-leads-optimization
+
+### Meta Ads Agency Suite: Audit, Spy, Scale & Client Reports — AI Agent Skill ($4.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/meta-ads-agency-suite/
+- Buy Instant ZIP: https://whop.com/checkout/plan_4cBXAZLoXWBHi
+- Summary: Run /meta spy, policy, audit, scale, hooks, report & proposals in one OS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: meta-ads-agency-suite, facebook-ads-command-center, all-in-one-meta-ads-skill, agency-ad-account-audit, meta-ads-client-proposal, roas-scaling-and-policy, paid-social-agency-os, meta-ads-workflow-automation
+
+### Shop Product Photo Studio: 6 Ad Shots, No API Keys — AI Agent Skill ($3.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/shop-product-photo-studio/
+- Buy Instant ZIP: https://whop.com/checkout/plan_rnh4L1apZ0JWK
+- Summary: Turn 1 product brief into 6 e-commerce & Meta ad shots with zero API keys. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: product-photography-prompts, ecommerce-ad-photo-suite, shopify-product-shots, 6-shot-sku-brief, studio-product-lighting, dtc-lifestyle-photography, macro-product-shot-list, meta-ad-product-visuals
+
+### Landing Page CRO & Anti-AI-Slop Conversion Rewriter — AI Agent Skill ($3.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/anti-ai-slop-cro-rewriter/
+- Buy Instant ZIP: https://whop.com/checkout/plan_BuVkhNRxFX3NY
+- Summary: Strip 24+ AI-slop clichés & rewrite landing pages for real paid-traffic conversion. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: anti-ai-slop-rewriter, landing-page-cro-audit, remove-ai-cliches, humanize-saas-copy, website-conversion-rewriter, fix-vague-hero-headline, landing-page-copy-optimization, cta-rewrite-tool
+
+### Cold Outreach Machine: Signal Emails & LinkedIn DMs — AI Agent Skill ($3.99)
+- Category: Sales & Lead Gen
+- URL: https://stephanbaum.github.io/skillvault-store/skills/b2b-cold-outreach-machine/
+- Buy Instant ZIP: https://whop.com/checkout/plan_KSbxcMce7efvW
+- Summary: Score B2B prospect signals & write <90-word cold emails buyers actually answer. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: b2b-cold-email-generator, signal-based-outreach, linkedin-outreach-sequence, cold-email-personalization, outbound-sales-machine, trigger-event-cold-email, book-b2b-sales-calls, sdr-outreach-playbook
+
+### Stripe Billing & Webhook Auditor: Fix Revenue Leaks — AI Agent Skill ($2.99)
+- Category: Dev & Ops
+- URL: https://stephanbaum.github.io/skillvault-store/skills/stripe-webhook-billing-auditor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_7AaMo1knRhGUw
+- Summary: Catch 12 silent Stripe webhook & billing bugs before real cards hit production. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: stripe-billing-auditor, stripe-signature-verification, stripe-idempotency-audit, fix-stripe-revenue-leaks, stripe-subscription-churn-bug, constructevent-raw-body, saas-billing-security, stripe-checkout-audit
+
+### Supabase & Postgres RLS Clinic: Lock Down Data Leaks — AI Agent Skill ($2.99)
+- Category: Dev & Ops
+- URL: https://stephanbaum.github.io/skillvault-store/skills/supabase-rls-security-clinic/
+- Buy Instant ZIP: https://whop.com/checkout/plan_TUuo7JKoFyfWB
+- Summary: Lock down exposed Supabase tables, USING (true) leaks & slow auth.uid() policies. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: supabase-rls-audit, postgres-row-level-security, fix-supabase-data-leak, using-true-policy-risk, security-definer-search-path, supabase-service-role-leak, lock-down-supabase-tables, supabase-pre-launch-security
+
+### Playwright Flaky Test Fixer: Stop CI Retries Fast — AI Agent Skill ($2.99)
+- Category: Dev & Ops
+- URL: https://stephanbaum.github.io/skillvault-store/skills/playwright-flaky-test-fixer/
+- Buy Instant ZIP: https://whop.com/checkout/plan_aIR6XhQt1rbQ7
+- Summary: Eliminate flaky Playwright CI retries by catching 12 timing & selector traps. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: playwright-flaky-test-fixer, stop-ci-retries-playwright, fix-waitfortimeout, playwright-best-practices-audit, deterministic-e2e-tests, playwright-locator-refactor, web-first-assertions, ci-test-stability
+
+### ChatGPT Brand Citation & AI Share-of-Voice Auditor — AI Agent Skill ($3.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/chatgpt-brand-citation-auditor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_iCZMH71imXTOK
+- Summary: Find out if ChatGPT recommends you—or sends buyers to your rivals. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: chatgpt-brand-visibility, ai-search-optimization, geo-citation-audit, ai-share-of-voice, generative-engine-optimization, llm-brand-mentions, chatgpt-seo-tracker, ai-recommendation-audit
+
+### Shopify Competitor Catalog & Price-Gap Spy — AI Agent Skill ($3.99)
+- Category: E-Commerce
+- URL: https://stephanbaum.github.io/skillvault-store/skills/shopify-competitor-catalog-spy/
+- Buy Instant ZIP: https://whop.com/checkout/plan_NpbbIjiKumpdd
+- Summary: Spot rival Shopify price gaps & sold-out bestsellers in 1 prompt. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: shopify-competitor-spy, shopify-catalog-analyzer, dtc-pricing-intelligence, shopify-bestseller-finder, stockout-velocity-tracker, ecommerce-price-gap, shopify-product-research, competitor-merchandising
+
+### YouTube Transcript to Viral Shorts & Thread Extractor — AI Agent Skill ($2.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/youtube-transcript-clip-repurposer/
+- Buy Instant ZIP: https://whop.com/checkout/plan_6ZsmWh8qt8Ssv
+- Summary: Turn 1 YouTube link into 5 viral Shorts & a 7-post X thread. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: youtube-to-shorts, youtube-transcript-repurposer, viral-clip-finder, podcast-clip-timestamps, youtube-to-x-thread, video-to-newsletter, short-form-clip-extractor, youtube-content-repurposing
+
+### 7-Day Solo Micro-SaaS Scope Cutter & Launch OS — AI Agent Skill ($4.99)
+- Category: Product & Strategy
+- URL: https://stephanbaum.github.io/skillvault-store/skills/pieter-levels-ship-fast-os/
+- Buy Instant ZIP: https://whop.com/checkout/plan_JrMGTovQPdvkj
+- Summary: Cut 75% of your bloated MVP spec & ship by Sunday. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: pieter-levels-make, ship-fast-mvp, micro-saas-scope-cutter, 7-day-startup-sprint, indie-hacker-playbook, cut-mvp-bloat, mrr-customer-calculator, solo-founder-roadmap
+
+### 5-Pillar B2B Product Positioning & Sales Pitch OS — AI Agent Skill ($4.99)
+- Category: Product & Strategy
+- URL: https://stephanbaum.github.io/skillvault-store/skills/april-dunford-positioning-os/
+- Buy Instant ZIP: https://whop.com/checkout/plan_NM3jrXFpSaC1t
+- Summary: Fix vague SaaS positioning that sounds like every rival. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: april-dunford-positioning, obviously-awesome-framework, b2b-saas-positioning, product-marketing-canvas, competitor-differentiation-matri, sales-pitch-narrative, fix-homepage-messaging, market-category-strategy
+
+### Direct-Response Headline Lab & Copy Clinic OS — AI Agent Skill ($4.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/david-ogilvy-copywriting-os/
+- Buy Instant ZIP: https://whop.com/checkout/plan_EJiwsPN3047CV
+- Summary: Kill empty adjectives & write 10 headlines that actually sell. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: david-ogilvy-copywriting, direct-response-headlines, sales-page-copy-audit, headline-ab-test-lab, remove-weasel-words, landing-page-copy-clinic, conversion-copywriting, factual-ad-headlines
+
+### 47 Psychological Hooks Engine & Viral Opener Lab — AI Agent Skill ($2.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/psychological-hooks-engine/
+- Buy Instant ZIP: https://whop.com/checkout/plan_aBzDW0tpxv2DO
+- Summary: Stop the scroll in 3 seconds with 47 proven psychological hooks. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: viral-video-hooks, instagram-reels-hooks, tiktok-opening-lines, youtube-shorts-hooks, psychological-hooks, carousel-slide-1-titles, scroll-stopping-openers, hook-scorer
+
+### 3% Twist Brand Identity & 9-Stage Drop Launch OS — AI Agent Skill ($4.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/virgil-abloh-free-game-os/
+- Buy Instant ZIP: https://whop.com/checkout/plan_WNCDPOEhE7POO
+- Summary: Build a culturally iconic brand using the 3% Rule & FREE GAME A–Z. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: virgil-abloh-3-percent-rule, free-game-brand-guide, streetwear-brand-launch, dtc-brand-strategy, tourist-vs-purist, brand-identity-audit, fashion-drop-plan, personal-design-language
+
+### 6-Level Offer Upgrade Ladder & Risk-Reversal Builder — AI Agent Skill ($2.99)
+- Category: Sales & Lead Gen
+- URL: https://stephanbaum.github.io/skillvault-store/skills/six-level-offer-upgrade-ladder/
+- Buy Instant ZIP: https://whop.com/checkout/plan_8LGGMqL2tXETW
+- Summary: Upgrade Any Weak Offer in 60 Seconds. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: offer-creation, b2b-offer-upgrade, agency-pitch-rewrite, risk-reversal-guarantee, high-ticket-offer, offer-ladder, guarantee-breakeven-calculator, cold-email-offer
+
+### Nasdaq Stock, Options & Earnings Signal Desk — AI Agent Skill ($12.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/nasdaq-stock-options-earnings-desk/
+- Buy Instant ZIP: https://whop.com/checkout/plan_DoYHfAqz1XHuz
+- Summary: OPTIONS & EARNINGS EDGE. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: nasdaq-stock-analysis, options-max-pain-calculator, earnings-volatility, put-call-ratio, short-squeeze-scanner, 13f-institutional-holdings, stock-signal-desk, trading-research-agent
+
+### AI Portfolio Manager, Risk & Rebalancer — AI Agent Skill ($14.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/ai-portfolio-risk-rebalancer/
+- Buy Instant ZIP: https://whop.com/checkout/plan_bJinL3ppv2gxZ
+- Summary: AI PORTFOLIO RISK & REBALANCE. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: portfolio-manager, portfolio-rebalancing, risk-management, sharpe-ratio-calculator, value-at-risk, tax-loss-harvesting, interactive-brokers-agent, all-weather-portfolio
+
+### Anti-Slop Website & App Redesign Studio — AI Agent Skill ($12.99)
+- Category: UX & UI Design
+- URL: https://stephanbaum.github.io/skillvault-store/skills/anti-slop-website-redesign-studio/
+- Buy Instant ZIP: https://whop.com/checkout/plan_ediitJNHooGE0
+- Summary: KILL GENERIC AI WEB DESIGN. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: anti-slop-design, website-redesign, design-system, design-md, wcag-contrast-checker, tailwind-tokens, ui-audit, landing-page-design
+
+### Faceless Shorts & Animated Explainer Studio — AI Agent Skill ($9.99)
+- Category: Image & Video
+- URL: https://stephanbaum.github.io/skillvault-store/skills/faceless-shorts-explainer-studio/
+- Buy Instant ZIP: https://whop.com/checkout/plan_PZxqT1QaksWxI
+- Summary: VIRAL SHORTS ZERO API KEYS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: faceless-shorts, animated-explainer, youtube-shorts-maker, kinetic-captions-srt, tiktok-video-script, reels-scriptwriter, kling-video-prompts, heygen-video
+
+### PDF, Invoice & Bank Statement Verifier to CSV — AI Agent Skill ($12.99)
+- Category: Finance & Accounting
+- URL: https://stephanbaum.github.io/skillvault-store/skills/pdf-invoice-bank-verifier-csv/
+- Buy Instant ZIP: https://whop.com/checkout/plan_3LP3DGWB14thV
+- Summary: ZERO-ERROR INVOICE TO CSV. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: pdf-invoice-extractor, invoice-to-csv, receipt-scanner-csv, bank-statement-verifier, ocr-accuracy-testing, duplicate-invoice-detector, bookkeeping-automation, quickbooks-csv
+
+### Codebase Architecture Map, Docs & QA Suite — AI Agent Skill ($9.99)
+- Category: Code Quality & Review
+- URL: https://stephanbaum.github.io/skillvault-store/skills/codebase-architecture-docs-qa-suite/
+- Buy Instant ZIP: https://whop.com/checkout/plan_1rkzuFgvmetMT
+- Summary: MAP ANY REPO AUDIT DOCS & QA. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: codebase-architecture-diagram, explain-codebase, circular-dependency-checker, documentation-accuracy-audit, readme-audit, missing-env-vars, generate-test-cases, qa-test-matrix
+
+### 20-Slot Value Compounder & Owner Earnings DCF Advisor — AI Agent Skill ($12.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/buffett-punch-card-value-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_X9zHKBwvKncQA
+- Summary: ONLY 20 LIFETIME BETS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: warren-buffett-advisor, 20-slot-punch-card, owner-earnings-calculator, margin-of-safety, intrinsic-value-dcf, value-investing, economic-moat-analysis, circle-of-competence
+
+### Cashflow Quadrant & True Asset Freedom Advisor — AI Agent Skill ($12.99)
+- Category: Finance & Accounting
+- URL: https://stephanbaum.github.io/skillvault-store/skills/rich-dad-cashflow-freedom-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_mwM1KZXI8tyo8
+- Summary: ESCAPE THE RAT RACE. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: rich-dad-poor-dad, cashflow-quadrant, esbi-quadrant, escape-rat-race, passive-income-calculator, asset-vs-liability, good-debt-bad-debt, financial-freedom-planner
+
+### Power-Law Asymmetric Bet & Monopoly Filter Advisor — AI Agent Skill ($12.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/power-law-asymmetric-bet-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_PdyMRc1BMoYjf
+- Summary: HUNT 100X OUTLIERS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: the-power-law, zero-to-one, peter-thiel-7-questions, asymmetric-bets, venture-capital-framework, barbell-strategy, startup-bet-evaluator, angel-investing-tool
+
+### Stay-Rich Runway & Behavioral Wealth Simulator — AI Agent Skill ($12.99)
+- Category: Finance & Accounting
+- URL: https://stephanbaum.github.io/skillvault-store/skills/psychology-of-money-wealth-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_nGrUpUgDOT5B2
+- Summary: GET RICH STAY RICH. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: psychology-of-money, stay-rich-plan, behavioral-finance, room-for-error, compounding-calculator, cost-of-panic-selling, enough-freedom-number, fee-drag-calculator
+
+### All-Weather 4-Season Risk Parity & Debt Cycle Advisor — AI Agent Skill ($12.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/dalio-all-weather-debt-cycles-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_eA1ItsfiqVjZS
+- Summary: SURVIVE EVERY DEBT CYCLE. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: ray-dalio-all-weather, risk-parity-portfolio, big-debt-cycles, four-seasons-investing, portfolio-rebalance-trades, stagflation-stress-test, deflation-hedge, volatility-risk-contribution
+
+### Inversion Pre-Mortem & 25-Bias Decision Advisor — AI Agent Skill ($12.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/munger-inversion-lollapalooza-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_Qr6Lgcs5ee63L
+- Summary: INVERT EVERY BIG DECISION. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: charlie-munger-checklist, inversion-thinking, 25-cognitive-biases, lollapalooza-effect, pre-mortem-analysis, incentive-caused-bias, mental-models-decision, behavioral-investing
+
+### 4-Bucket Conscious Spending & Automation Plan OS — AI Agent Skill ($12.99)
+- Category: Finance & Accounting
+- URL: https://stephanbaum.github.io/skillvault-store/skills/ramit-conscious-spending-rich-life-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_Xubz001HPq5Yk
+- Summary: SPEND GUILT-FREE. AUTOMATE WEALTH. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: conscious-spending-plan, rich-life-money-system, automated-payday-transfers, personal-budget-planner, money-dials-framework, advisor-fee-calculator, guilt-free-spending, fixed-costs-percentage
+
+### Code, Media & Equity Leverage Decision Advisor — AI Agent Skill ($12.99)
+- Category: Business & Operations
+- URL: https://stephanbaum.github.io/skillvault-store/skills/naval-specific-knowledge-leverage-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_DeQwsZGiMVXNQ
+- Summary: STOP RENTING YOUR TIME. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: naval-ravikant-wealth, specific-knowledge, permissionless-leverage, code-and-media-leverage, aspirational-hourly-rate, productize-yourself, stop-renting-time, equity-wealth-roadmap
+
+### Antifragile 85/15 Barbell & Ruin-Filter Risk Advisor — AI Agent Skill ($12.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/taleb-antifragile-barbell-risk-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_Flo0AQkI4PIKn
+- Summary: PROFIT FROM BLACK SWANS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: nassim-taleb-antifragile, black-swan-risk-audit, 85-15-barbell-strategy, ruin-risk-calculator, skin-in-the-game, via-negativa-portfolio, short-volatility-trap, convexity-score
+
+### 5-Minute 10-Point Moat & Margin-of-Safety Stock Screener — AI Agent Skill ($4.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/buffett-munger-5-min-stock-screen/
+- Buy Instant ZIP: https://whop.com/checkout/plan_v7Vb6HykWnTBe
+- Summary: 5-MIN MOAT STOCK SCREEN. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: warren-buffett, charlie-munger, stock-screener, moat-check, value-investing, margin-of-safety, owner-earnings, value-trap
+
+### Humanize AI Copy & Kill Generic AI Slop — AI Agent Skill ($4.99)
+- Category: Writing & Content
+- URL: https://stephanbaum.github.io/skillvault-store/skills/anti-slop-prompt-copy-humanizer/
+- Buy Instant ZIP: https://whop.com/checkout/plan_DXyYNg5noHfd1
+- Summary: KILL AI SLOP COPY. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: humanize-ai, humanize-writing, anti-slop, academic-writing-editor, remove-ai-tone, copy-editing, rewrite-draft, human-voice-score
+
+### Viral Reels, TikTok & YouTube Shorts Hook Writer — AI Agent Skill ($4.99)
+- Category: Social Media
+- URL: https://stephanbaum.github.io/skillvault-store/skills/viral-short-hook-script-studio/
+- Buy Instant ZIP: https://whop.com/checkout/plan_3jRNQadoIFr3g
+- Summary: STOP THE 2-SEC SCROLL. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: youtube-shorts, tiktok-hooks, instagram-reels, viral-hook-writer, short-form-script, ugc-hooks, video-script, retention
+
+### 9-Seat Multi-Lens Wealth & Risk Decision Board OS — AI Agent Skill ($9.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/wealth-legends-board-of-9-advisors/
+- Buy Instant ZIP: https://whop.com/checkout/plan_HgVDqnHubJiej
+- Summary: 9 LEGENDS VOTE YOUR BET. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: wealth-advisor, warren-buffett, charlie-munger, ray-dalio, nassim-taleb, rich-dad, naval-ravikant, investment-decision
+
+### 3-Fund Index Portfolio & Fee-Drag Calculator Advisor — AI Agent Skill ($4.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/bogleheads-3-fund-fee-drag-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_kkRf1Ypb696SR
+- Summary: STOP LOSING TO FUND FEES. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: bogleheads, 3-fund-portfolio, expense-ratio, fee-drag-calculator, index-funds, asset-allocation, rebalancing, advisor-fee
+
+### GARP Tenbagger PEG Ratio & Earnings Growth Advisor — AI Agent Skill ($7.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/peter-lynch-tenbagger-peg-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_Yyc4OUS0JX952
+- Summary: SPOT 10X TENBAGGERS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: peter-lynch, tenbagger, peg-ratio, pegy, garp-investing, stock-valuation, diworsification, fast-grower
+
+### Defensive Value & Graham Number Margin-of-Safety Advisor — AI Agent Skill ($7.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/benjamin-graham-intelligent-investor-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_LF3L30qyIU21o
+- Summary: INTELLIGENT INVESTOR. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: benjamin-graham, intelligent-investor, graham-number, margin-of-safety, net-net, ncav, defensive-investor, value-investing
+
+### UI Motion & Framer Motion Micro-Interaction Studio — AI Agent Skill ($8.99)
+- Category: UX & UI Design
+- URL: https://stephanbaum.github.io/skillvault-store/skills/framer-motion-ui-choreographer-pro/
+- Buy Instant ZIP: https://whop.com/checkout/plan_F0bwpJax8zFp2
+- Summary: 60FPS UI MOTION PRO. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: framer-motion, ui-animation, micro-interactions, spring-physics, tailwind, 60fps, reduced-motion, easing-curves
+
+### FIRE & Coast-FIRE Freedom Number Calculator — AI Agent Skill ($4.99)
+- Category: Finance & Accounting
+- URL: https://stephanbaum.github.io/skillvault-store/skills/fire-coast-fire-freedom-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_2t8I9eiqLzLqE
+- Summary: FIND YOUR FREEDOM DATE. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: fire-calculator, coast-fire, barista-fire, 4-percent-rule, financial-independence, early-retirement, safe-withdrawal-rate, finance-accounting
+
+### Tactical Empathy & Ackerman Ladder Negotiation Coach — AI Agent Skill ($7.99)
+- Category: Sales & Lead Gen
+- URL: https://stephanbaum.github.io/skillvault-store/skills/chris-voss-tactical-negotiation-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_H92n3OnGvRxCz
+- Summary: NEVER SPLIT THE DEAL. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: negotiation-coach, ackerman-model, chris-voss, never-split-the-difference, salary-negotiation, calibrated-questions, contract-renewal, sales-lead-gen
+
+### CENTS Scalable Business Model & Asset Filter Advisor — AI Agent Skill ($7.99)
+- Category: Business & Operations
+- URL: https://stephanbaum.github.io/skillvault-store/skills/millionaire-fastlane-cents-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_0c0vQjzx0i5ls
+- Summary: BUILD REAL ASSET EQUITY. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: millionaire-fastlane, cents-framework, business-model-audit, startup-evaluation, exit-valuation, scalable-business, asset-equity, business-operations
+
+### Market Cycle Pendulum & Second-Level Thinking Advisor — AI Agent Skill ($7.99)
+- Category: Trading & Investing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/howard-marks-market-cycle-advisor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_BiTLBCCtn5QQK
+- Summary: READ THE PENDULUM. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: howard-marks, market-cycle, second-level-thinking, pendulum, dry-powder, risk-posture, contrarian-investing, trading-investing
+
+### TikTok Ad Library & Viral Hook Competitor Spy — AI Agent Skill ($4.99)
+- Category: Marketing & SEO
+- URL: https://stephanbaum.github.io/skillvault-store/skills/tiktok-ad-library-competitor-spy/
+- Buy Instant ZIP: https://whop.com/checkout/plan_Y9Y7yGGKt9usY
+- Summary: FIND WINNING TIKTOK ADS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: tiktok-ad-library-spy, free-tiktok-ad-spy, viral-tiktok-ad-hooks, winning-tiktok-creative, dtc-tiktok-competitor-spy, tiktok-hook-archetypes, evergreen-tiktok-ads, ugc-ad-swipe-scripts
+
+### Kinetic Captions & Shorts Auto-Cutter (FFmpeg + ASS) — AI Agent Skill ($4.99)
+- Category: Image & Video
+- URL: https://stephanbaum.github.io/skillvault-store/skills/kinetic-captions-ffmpeg-shorts-cutter/
+- Buy Instant ZIP: https://whop.com/checkout/plan_6qF7i5GdDxHy2
+- Summary: AUTO-CUT & VIRAL CAPTIONS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: kinetic-captions-generator, ass-subtitle-shorts, ffmpeg-shorts-auto-cutter, tiktok-reels-safe-zone-check, word-highlight-captions, free-shorts-caption-tool, trim-video-silence-gaps, 9-16-vertical-video-cutter
+
+### Video & Game SFX Pack Studio (Cue Sheet + Real WAV) — AI Agent Skill ($5.00)
+- Category: Image & Video
+- URL: https://stephanbaum.github.io/skillvault-store/skills/video-game-sfx-pack-studio/
+- Buy Instant ZIP: https://whop.com/checkout/plan_hWEA7FBZ68AWq
+- Summary: PRO VIDEO & GAME SFX PACK. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: video-sfx-pack-generator, game-sound-effects-wav, whoosh-hit-ui-click-pack, timed-sfx-cue-sheet, synthesize-16-bit-wav, youtube-edit-sound-effects, dialogue-safe-dbfs-sfx, indie-game-audio-pack
+
+### Animated Chart Race & Data Video Maker (HTML to MP4) — AI Agent Skill ($7.00)
+- Category: Image & Video
+- URL: https://stephanbaum.github.io/skillvault-store/skills/animated-chart-race-video-maker/
+- Buy Instant ZIP: https://whop.com/checkout/plan_9M8NHGzKSrs0L
+- Summary: CSV TO VIRAL CHART VIDEOS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: bar-chart-race-maker, animated-data-video, csv-to-mp4-chart, viral-chart-animation, 9-16-shorts-data-video, line-race-animation, html5-canvas-chart-video, data-storytelling-video
+
+### Influencer Finder, Fake-Follower Audit & Pitch Kit — AI Agent Skill ($5.00)
+- Category: Social Media
+- URL: https://stephanbaum.github.io/skillvault-store/skills/influencer-finder-sponsorship-pitch-kit/
+- Buy Instant ZIP: https://whop.com/checkout/plan_RLLBUnIMfZ1sl
+- Summary: VET CREATORS & CLOSE DEALS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: influencer-fake-follower-audit, creator-sponsorship-rates, influencer-cpm-calculator, brand-collab-pitch-kit, vet-youtube-tiktok-creators, creator-outreach-emails, influencer-roi-breakeven, micro-influencer-finder
+
+### Academic Prose Clarity & Journal Style Editor — AI Agent Skill ($4.99)
+- Category: Writing & Content
+- URL: https://stephanbaum.github.io/skillvault-store/skills/academic-prose-clarity-editor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_UHTisuBxgNmd6
+- Summary: CUT BLOAT. PUBLISH FAST. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: academic-writing-editor, tighten-thesis-prose, journal-style-clarity, remove-nominalizations, preserve-citations-editing, imrad-passive-voice-audit, abstract-clarity-score, grant-draft-polisher
+
+### Academic Quote & Citation Standards Checker — AI Agent Skill ($4.99)
+- Category: Writing & Content
+- URL: https://stephanbaum.github.io/skillvault-store/skills/academic-quote-citation-standards/
+- Buy Instant ZIP: https://whop.com/checkout/plan_rM8MNciilPE2q
+- Summary: FIX EVERY CITATION FAST. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: apa-7-citation-checker, mla-9-quote-audit, ieee-reference-validator, chicago-17-style-check, orphan-citation-finder, block-quote-threshold-check, direct-quote-page-locator, bibtex-reference-matcher
+
+### Academic Facts & Primary Source Researcher — AI Agent Skill ($5.99)
+- Category: Research & Analysis
+- URL: https://stephanbaum.github.io/skillvault-store/skills/academic-facts-source-researcher/
+- Buy Instant ZIP: https://whop.com/checkout/plan_5voiRukThdnqg
+- Summary: VERIFY FACTS. PRIMARY ONLY. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: primary-source-researcher, verify-academic-statistics, peer-reviewed-fact-check, source-authority-ranking, freshness-half-life-check, triangulate-research-stats, europe-pmc-google-scholar, academic-dossier-bibtex
+
+### Academic Argumentation Defender & Reviewer-2 Lab — AI Agent Skill ($7.99)
+- Category: Research & Analysis
+- URL: https://stephanbaum.github.io/skillvault-store/skills/academic-argument-defender/
+- Buy Instant ZIP: https://whop.com/checkout/plan_nes4wI7hw6VQx
+- Summary: BULLETPROOF YOUR THESIS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: reviewer-2-simulator, academic-argument-audit, toulmin-logic-map, thesis-defense-prep, causal-overclaim-checker, viva-defense-questions, peer-review-stress-test, academic-fallacy-detector
+
+### Back Up Academic Claims with Real Evidence — AI Agent Skill ($9.99)
+- Category: Research & Analysis
+- URL: https://stephanbaum.github.io/skillvault-store/skills/academic-claim-evidence-backer/
+- Buy Instant ZIP: https://whop.com/checkout/plan_SPWrdZ4JrN84o
+- Summary: BACK CLAIMS WITH PROOF. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: academic-evidence-finder, back-up-paper-claims, peer-reviewed-citations, retraction-checker, verbatim-quote-verification, evidence-grading-a-to-f, prevent-overclaiming, academic-bibtex-builder
+
+### MATLAB Formula to LaTeX & Nomenclature Builder — AI Agent Skill ($4.99)
+- Category: Technical Documentation
+- URL: https://stephanbaum.github.io/skillvault-store/skills/matlab-formula-latex-translator/
+- Buy Instant ZIP: https://whop.com/checkout/plan_De62gRwaWU9yj
+- Summary: Clean Math. Zero Typos. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: matlab-to-latex-converter, octave-equation-to-latex, thesis-nomenclature-table, auto-generate-latex-math, scientific-symbol-table, free-matlab-latex-tool, engineering-thesis-equations, parse-matlab-expressions
+
+### MATLAB Formula Verifier & Dimensional Unit Auditor — AI Agent Skill ($6.99)
+- Category: Code Quality & Review
+- URL: https://stephanbaum.github.io/skillvault-store/skills/matlab-equation-bug-unit-auditor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_rrtOc6gwpcf3c
+- Summary: Catch Math Bugs Early. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: matlab-formula-auditor, si-dimensional-unit-checker, matlab-vs-latex-verification, catch-matlab-matrix-bugs, octave-equation-verifier, element-wise-operator-bug, radian-degree-matlab-trap, stem-thesis-code-audit
+
+### Thesis Data Table to Didactic Chart Blueprint — AI Agent Skill ($4.99)
+- Category: Research & Analysis
+- URL: https://stephanbaum.github.io/skillvault-store/skills/thesis-table-to-didactic-chart-architect/
+- Buy Instant ZIP: https://whop.com/checkout/plan_9vk1XtjoqXRqx
+- Summary: Pick Charts That Prove. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: what-chart-for-my-table, thesis-chart-selector, honest-data-visualization, tufte-lie-factor-check, block-dual-axis-charts, dumbbell-slopegraph-guide, apa-ieee-figure-caption, free-chart-blueprint
+
+### Data Table to Didactic Thesis Figures (SVG & MATLAB) — AI Agent Skill ($9.99)
+- Category: Research & Analysis
+- URL: https://stephanbaum.github.io/skillvault-store/skills/didactic-thesis-figure-studio/
+- Buy Instant ZIP: https://whop.com/checkout/plan_Jrbfl8YHkaMWD
+- Summary: Tables Into Proof Charts. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: thesis-figure-generator, csv-to-publication-svg, matlab-600-dpi-plot, latex-pgfplots-builder, colorblind-safe-thesis-chart, okabe-ito-scientific-plot, tufte-lie-factor-audit, didactic-scientific-figure
+
+### Lean 4 Formal Claim & Proof Rigor Checker — AI Agent Skill ($8.99)
+- Category: Code Quality & Review
+- URL: https://stephanbaum.github.io/skillvault-store/skills/lean4-claim-rigor-checker/
+- Buy Instant ZIP: https://whop.com/checkout/plan_1xoJPUnHkxFbT
+- Summary: Prove Claims. Zero Sorry. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: lean-4-proof-auditor, lean4-soundness-checker, sorry-admit-axiom-scanner, formal-verification-thesis, claim-to-theorem-drift, lean-4-scaffold-generator, print-axioms-probe, math-proof-rigor-check
+
+### MATLAB Formula & Parameter Sweep Didactic Plot Lab — AI Agent Skill ($7.99)
+- Category: Research & Analysis
+- URL: https://stephanbaum.github.io/skillvault-store/skills/matlab-formula-plot-didactic-lab/
+- Buy Instant ZIP: https://whop.com/checkout/plan_gjD6d0Ws2sIrO
+- Summary: Plot Models. Show Regimes. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: matlab-formula-plot-lab, parameter-sweep-visualization, damped-oscillator-plot-svg, numerical-convergence-plot, shaded-physical-regimes, didactic-math-figure, vectorized-matlab-plot-script, asymptote-safe-formula-plot
+
+### AI Draft, Pitch Deck & Report Fact-Checker — AI Agent Skill ($4.99)
+- Category: Research & Analysis
+- URL: https://stephanbaum.github.io/skillvault-store/skills/ai-draft-report-fact-checker/
+- Buy Instant ZIP: https://whop.com/checkout/plan_wrgheySmURD79
+- Summary: KILL FAKE AI STATS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: ai-fact-checker, catch-hallucinated-stats, pitch-deck-fact-check, verify-ai-draft-report, dead-link-citation-check, quote-drift-detector, free-fact-checking-skill, client-memo-verification
+
+### Roblox Luau Systems & Anti-Exploit Auditor — AI Agent Skill ($5.00)
+- Category: Game Development
+- URL: https://stephanbaum.github.io/skillvault-store/skills/roblox-luau-systems-exploit-auditor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_z8rDwoFsupOld
+- Summary: STOP LUAU EXPLOITS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: roblox-luau-exploit-auditor, roblox-anti-cheat-audit, remoteevent-security-check, roblox-datastore-dupe-fix, luau-server-authority, roblox-game-security, fix-infinite-gold-exploit, updateasync-session-lock
+
+### LinkedIn & Instagram Carousel Studio (PDF + PNG) — AI Agent Skill ($5.00)
+- Category: Social Media
+- URL: https://stephanbaum.github.io/skillvault-store/skills/linkedin-instagram-carousel-studio/
+- Buy Instant ZIP: https://whop.com/checkout/plan_2YiX1hezScrMs
+- Summary: SWIPE-READY CAROUSELS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: linkedin-pdf-carousel-maker, instagram-carousel-generator, notes-to-carousel-slides, swipe-ready-slide-deck, no-canva-carousel-tool, 4-5-instagram-carousel-png, slide-1-hook-optimizer, founder-linkedin-carousel
+
+### Interactive Product Demo Tour Builder (HTML) — AI Agent Skill ($7.00)
+- Category: Frontend & Web Apps
+- URL: https://stephanbaum.github.io/skillvault-store/skills/interactive-product-demo-tour-builder/
+- Buy Instant ZIP: https://whop.com/checkout/plan_yebApJNZpTazW
+- Summary: CLICKABLE APP TOURS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: interactive-product-tour, self-hosted-app-demo, clickable-saas-walkthrough, html-hotspot-demo-builder, navattic-storylane-alternative, zero-fee-product-demo, landing-page-interactive-demo, guided-onboarding-tour
+
+### n8n AI Agent Workflow Architect (Importable JSON) — AI Agent Skill ($6.00)
+- Category: Workflow Automation
+- URL: https://stephanbaum.github.io/skillvault-store/skills/n8n-ai-agent-workflow-json-architect/
+- Buy Instant ZIP: https://whop.com/checkout/plan_bRlzFYWXlG8nt
+- Summary: IMPORTABLE N8N AGENTS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: n8n-ai-agent-workflow, importable-n8n-json-builder, n8n-langchain-subnodes, n8n-security-secret-audit, fix-broken-n8n-workflow, n8n-automation-architect, n8n-mermaid-workflow-map, unauthenticated-n8n-check
+
+### Blood Idiom & Rust-to-Blood Syntax Auditor — AI Agent Skill ($4.99)
+- Category: Code Quality & Review
+- URL: https://stephanbaum.github.io/skillvault-store/skills/blood-idiom-rust-migrator/
+- Buy Instant ZIP: https://whop.com/checkout/plan_KEFanba1lt6fB
+- Summary: Fix Broken Blood Code. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: blood-lang, blood-v0-0-25, rust-to-blood, syntax-auditor, compiler-diagnostics, rewrite, code-quality-review, apis-backend
+
+### Blood Effects, Caps & Pre-Alpha Security Auditor — AI Agent Skill ($7.99)
+- Category: Security
+- URL: https://stephanbaum.github.io/skillvault-store/skills/blood-effects-security-cap-auditor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_sJ7zRONA2Azhs
+- Summary: Lock Down Blood Caps. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: blood-lang-security, blood-caps-audit, allow-ffi, pre-alpha-tls, least-privilege, securemap, security, code-quality-review
+
+### Blood Verify, Property & Deterministic Test Architect — AI Agent Skill ($9.99)
+- Category: Testing & Debugging
+- URL: https://stephanbaum.github.io/skillvault-store/skills/blood-verify-test-architect/
+- Buy Instant ZIP: https://whop.com/checkout/plan_U1GRRzJfv538O
+- Summary: Prove Every Blood State. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: blood-verify, blood-testing, property-testing, model-checking, memfs, deterministic-concurrency, testing-debugging, code-quality-review
+
+### 5-Pillar SEO & AI Search (GEO) Master Auditor — AI Agent Skill ($5.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/five-pillar-seo-geo-master-auditor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_CV8Qlv7bXOhhI
+- Summary: ALL 5 SEO PILLARS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: seo-audit, geo-audit, ai-search, local-seo-nap, technical-seo, llms-txt, marketing-seo, research-analysis
+
+### Radical-Honesty Sales Call & Dark-Pattern Closer — AI Agent Skill ($5.00)
+- Category: Sales & Lead Gen
+- URL: https://stephanbaum.github.io/skillvault-store/skills/radical-honesty-sales-ethics-closer-auditor/
+- Buy Instant ZIP: https://whop.com/checkout/plan_mB7WxJpQ8uVWI
+- Summary: HIGH-TRUST CLOSING. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: sales-call-audit, ethical-closing, radical-honesty, bad-news-first, dark-pattern-sales, talk-ratio, sales-lead-gen, business-operations
+
+### 10 Marketing Principles & Price-Framing Lab — AI Agent Skill ($5.00)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/ten-marketing-principles-price-framing-lab/
+- Buy Instant ZIP: https://whop.com/checkout/plan_kwevCfXQG2TFh
+- Summary: FRAME VALUE BETTER. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: value-equation, price-framing, marketing-principles, unique-mechanism, offer-audit, conversion-copy, marketing-seo, writing-content
+
+### Social Authority Frameworks: AIDA, STAR, SCQA & HEAR — AI Agent Skill ($4.99)
+- Category: Marketing & Creative
+- URL: https://stephanbaum.github.io/skillvault-store/skills/social-authority-content-framework-router/
+- Buy Instant ZIP: https://whop.com/checkout/plan_wjSBtlnGO0Rme
+- Summary: 6 POST FRAMEWORKS. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: content-frameworks, aida, star, scqa, hear, linkedin-authority-post, social-media, writing-content
+
+### Scope Lock: Brief & Prompt Triage — AI Agent Skill ($4.99)
+- Category: Productivity & Ops
+- URL: https://stephanbaum.github.io/skillvault-store/skills/scope-lock-brief-triage/
+- Buy Instant ZIP: https://whop.com/checkout/plan_iKPS737hl8ufU
+- Summary: Stop wasting tokens on messy five-in-one prompts. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: prompt-triage, scope-lock, brief-compression, context-compression, slack-summary, project-scoping, german-english, productivity
+
+### TLA+ Spec Auditor & TLC Trace Decoder — AI Agent Skill ($2.99)
+- Category: Code Quality & Testing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/tla-plus-model-checking-helper/
+- Buy Instant ZIP: https://whop.com/checkout/plan_k17iZLBOaQsEJ
+- Summary: Decode cryptic TLC counterexamples into minimal state-delta fixes. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: tla, tlaplus, tlc-model-checker, formal-verification, distributed-systems, invariants, deadlock, concurrency
+

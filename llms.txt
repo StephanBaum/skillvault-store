@@ -3,9 +3,10 @@
 > 103 production-ready, zero-vendor-lock-in AI agent skills (`SKILL.md` + deterministic Node.js/Python engines) and 19 discounted bundles for Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and ChatGPT.
 
 - Storefront Home: https://stephanbaum.github.io/skillvault-store/
-- Live Whop Storefront: https://whop.com/brussobaum-de/
-- 18 Free MIT Skills (GitHub / skills.sh): https://github.com/StephanBaum/skillvault-free-skills
-- One-command free install: `npx skills add StephanBaum/skillvault-free-skills`
+- Live Whop Storefront (122 Paid Products): https://whop.com/brussobaum-de/products/
+- Live MCP Market Storefront (3 Paid Mega-Suites: $49 / $29 / $29): https://mcpmarket.com/sellers/toptier
+- Open-Source MIT Starter CLI (18 skills): https://github.com/StephanBaum/skillvault-free-skills (`npx skills add StephanBaum/skillvault-free-skills`)
+- Complete Machine-Readable Catalog: https://stephanbaum.github.io/skillvault-store/llms-full.txt
 
 ## Discounted Bundles (19)
 
@@ -19,15 +20,26 @@
 - [Single-Tool High-Demand Snipers Pack (3 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/single-tool-snipers-pack/) — $7.99 — Buy: https://whop.com/checkout/plan_DznJOAvRlC0T9
 - [Iconic Founder & Copy Playbooks Vol. 2 (3 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/founder-playbooks-vol2-pack/) — $9.99 — Buy: https://whop.com/checkout/plan_Edy8q6JGNtYFO
 - [Wealth Legends Personal Finance & Investing Advisors (4 Skills)](https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-advisory-pack/) — $19.99 — Buy: https://whop.com/checkout/plan_teOKHP8QsdQwL
-- [Wealth Legends Personal Finance & Strategy Advisors Vol. 2 (5 Skills)](https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-vol2-pack/) — $22.99 — Buy: https://whop.com/checkout/plan_XFFBa52nllYcf
-- [Wealth Legends Complete Vault — 9 Advisors + Master Board (10 Skills)](https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-complete-9-pack/) — $24.99 — Buy: https://whop.com/checkout/plan_YTemyGFUFTFDg
+- [Wealth Legends Finance & Strategy Advisors Vol. 2 (5 Skills)](https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-vol2-pack/) — $22.99 — Buy: https://whop.com/checkout/plan_XFFBa52nllYcf
+- [Wealth Legends Complete Vault — 9 Advisors + Board (10 Skills)](https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-complete-9-pack/) — $24.99 — Buy: https://whop.com/checkout/plan_YTemyGFUFTFDg
 - [Viral Creator, Video & Sponsorship Pack (5 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/viral-creator-media-pack/) — $12.99 — Buy: https://whop.com/checkout/plan_UenG8WikNOXz9
 - [Viral Builders, Roblox, Carousels & n8n Pack (5 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/viral-builders-automation-pack/) — $14.99 — Buy: https://whop.com/checkout/plan_MyuHf2e8cI2mo
 - [SkillVault Complete All-Access Vault (All 103 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/) — $49.00 — Buy: https://whop.com/checkout/plan_boiAdv3XEcCXl
 - [Blood Lang Systems, Security & Verify Suite (3-in-1) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/blood-lang-systems-pack/) — $14.99 — Buy: https://whop.com/checkout/plan_RDbLKnj93lZJc
 - [Academic Writing & Evidence Suite (5-in-1) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/academic-writing-evidence-pack/) — $16.99 — Buy: https://whop.com/checkout/plan_8QqnYKn27egRe
 - [Academic STEM Formulas, Thesis Visuals & Lean 4 Pack (6-in-1)](https://stephanbaum.github.io/skillvault-store/bundles/stem-formulas-visuals-lean-pack/) — $19.99 — Buy: https://whop.com/checkout/plan_wCzyue5G2cEis
-- [Complete Academic Writing, STEM Formulas, Figures & Lean 4 Suite (11-in-1)](https://stephanbaum.github.io/skillvault-store/bundles/academic-thesis-master-suite/) — $29.99 — Buy: https://whop.com/checkout/plan_J3e4LehcMxkYf
+- [Academic Writing, STEM Formulas, Figures & Lean 4 (11-in-1)](https://stephanbaum.github.io/skillvault-store/bundles/academic-thesis-master-suite/) — $29.99 — Buy: https://whop.com/checkout/plan_J3e4LehcMxkYf
+
+## High-Intent Guides & Category Pages
+
+- [Best Claude Code Skills (2026) — 103 Production SKILL.md Workflows](https://stephanbaum.github.io/skillvault-store/best-claude-code-skills/) — 12 curated skills
+- [Best Cursor AI Agent Skills — Deterministic Local Scripts & Zero Lock-In](https://stephanbaum.github.io/skillvault-store/best-cursor-agent-skills/) — 15 curated skills
+- [Meta Ads AI Agent Skills — Competitor Spy, ROAS Audit & Policy Pre-Flight](https://stephanbaum.github.io/skillvault-store/meta-ads-ai-agent-skills/) — 9 curated skills
+- [SEO & AI Search (GEO) Agent Skills — ChatGPT Citations & AI Overview Gaps](https://stephanbaum.github.io/skillvault-store/seo-geo-ai-search-skills/) — 7 curated skills
+- [DevOps, Security & Formal Verification AI Skills — Stripe, Supabase, TLA+, SOC 2](https://stephanbaum.github.io/skillvault-store/devops-security-ai-skills/) — 13 curated skills
+- [Wealth Legends & Portfolio Risk AI Advisors — Buffett, Munger, Dalio, Taleb](https://stephanbaum.github.io/skillvault-store/wealth-investing-ai-advisors/) — 20 curated skills
+- [Academic Writing, Citation, MATLAB & Lean 4 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/academic-research-ai-skills/) — 12 curated skills
+- [Replace $600/mo in SaaS Subscriptions with One-Time $49 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/replace-saas-subscriptions/) — 9 curated skills
 
 ## Individual AI Agent Skills (103)
 
@@ -44,9 +56,9 @@
 - [Multilingual Voice & Episode Repurposer — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/voice-dub-repurposer/) (Writing & Audio, $8.00) — Buy: https://whop.com/checkout/plan_HAK0h9hsV4BG0
 - [E-Commerce Price & Defect Spy — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/amazon-pricing-spy/) (E-Commerce Ops, $9.00) — Buy: https://whop.com/checkout/plan_oclAxLROFryh2
 - [Reddit & SERP Opportunity Miner — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/reddit-serp-miner/) (Research & SEO, $7.00) — Buy: https://whop.com/checkout/plan_2jf5g17ORTaFs
-- [Payload CMS Zero-Mod Operator — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/payload-zero-mod-operator/) (APIs & Backend, Free) — Buy: https://whop.com/checkout/plan_zmNQ3SoiC91qh
-- [Meta Ad Library Competitor Spy — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/meta-ad-library-spy/) (Marketing & Creative, Free) — Buy: https://whop.com/checkout/plan_QHVW4g4XA4rPQ
-- [EU & US Official Company KYB Checker — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/eu-us-company-kyb-checker/) (Legal & Compliance, Free) — Buy: https://whop.com/checkout/plan_VtssDDAJkyjha
+- [Payload CMS Zero-Mod Operator — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/payload-zero-mod-operator/) (APIs & Backend, $4.99) — Buy: https://whop.com/checkout/plan_zmNQ3SoiC91qh
+- [Meta Ad Library Competitor Spy — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/meta-ad-library-spy/) (Marketing & Creative, $4.99) — Buy: https://whop.com/checkout/plan_QHVW4g4XA4rPQ
+- [EU & US Official Company KYB Checker — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/eu-us-company-kyb-checker/) (Legal & Compliance, $4.99) — Buy: https://whop.com/checkout/plan_VtssDDAJkyjha
 - [3-Tier Value-Based Pricing & Proposal Negotiation OS — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/chris-do-value-pricing-os/) (Sales & Lead Gen, $4.99) — Buy: https://whop.com/checkout/plan_5CXxnaPlXljl7
 - [Circadian 90-Min Deep Focus & Caffeine Protocol OS — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/huberman-circadian-focus-os/) (Productivity, $4.99) — Buy: https://whop.com/checkout/plan_qdD5B7PHV9J2S
 - [YouTube Retention, Pacing & CTR Packaging OS — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/mrbeast-retention-packaging-os/) (Image & Video, $4.99) — Buy: https://whop.com/checkout/plan_796MZ5t554MZY
@@ -92,45 +104,45 @@
 - [4-Bucket Conscious Spending & Automation Plan OS — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/ramit-conscious-spending-rich-life-advisor/) (Finance & Accounting, $12.99) — Buy: https://whop.com/checkout/plan_Xubz001HPq5Yk
 - [Code, Media & Equity Leverage Decision Advisor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/naval-specific-knowledge-leverage-advisor/) (Business & Operations, $12.99) — Buy: https://whop.com/checkout/plan_DeQwsZGiMVXNQ
 - [Antifragile 85/15 Barbell & Ruin-Filter Risk Advisor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/taleb-antifragile-barbell-risk-advisor/) (Trading & Investing, $12.99) — Buy: https://whop.com/checkout/plan_Flo0AQkI4PIKn
-- [5-Minute 10-Point Moat & Margin-of-Safety Stock Screener — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/buffett-munger-5-min-stock-screen/) (Trading & Investing, Free) — Buy: https://whop.com/checkout/plan_v7Vb6HykWnTBe
-- [Humanize AI Copy & Kill Generic AI Slop — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/anti-slop-prompt-copy-humanizer/) (Writing & Content, Free) — Buy: https://whop.com/checkout/plan_DXyYNg5noHfd1
-- [Viral Reels, TikTok & YouTube Shorts Hook Writer — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/viral-short-hook-script-studio/) (Social Media, Free) — Buy: https://whop.com/checkout/plan_3jRNQadoIFr3g
+- [5-Minute 10-Point Moat & Margin-of-Safety Stock Screener — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/buffett-munger-5-min-stock-screen/) (Trading & Investing, $4.99) — Buy: https://whop.com/checkout/plan_v7Vb6HykWnTBe
+- [Humanize AI Copy & Kill Generic AI Slop — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/anti-slop-prompt-copy-humanizer/) (Writing & Content, $4.99) — Buy: https://whop.com/checkout/plan_DXyYNg5noHfd1
+- [Viral Reels, TikTok & YouTube Shorts Hook Writer — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/viral-short-hook-script-studio/) (Social Media, $4.99) — Buy: https://whop.com/checkout/plan_3jRNQadoIFr3g
 - [9-Seat Multi-Lens Wealth & Risk Decision Board OS — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/wealth-legends-board-of-9-advisors/) (Trading & Investing, $9.99) — Buy: https://whop.com/checkout/plan_HgVDqnHubJiej
-- [3-Fund Index Portfolio & Fee-Drag Calculator Advisor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/bogleheads-3-fund-fee-drag-advisor/) (Trading & Investing, Free) — Buy: https://whop.com/checkout/plan_kkRf1Ypb696SR
+- [3-Fund Index Portfolio & Fee-Drag Calculator Advisor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/bogleheads-3-fund-fee-drag-advisor/) (Trading & Investing, $4.99) — Buy: https://whop.com/checkout/plan_kkRf1Ypb696SR
 - [GARP Tenbagger PEG Ratio & Earnings Growth Advisor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/peter-lynch-tenbagger-peg-advisor/) (Trading & Investing, $7.99) — Buy: https://whop.com/checkout/plan_Yyc4OUS0JX952
 - [Defensive Value & Graham Number Margin-of-Safety Advisor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/benjamin-graham-intelligent-investor-advisor/) (Trading & Investing, $7.99) — Buy: https://whop.com/checkout/plan_LF3L30qyIU21o
 - [UI Motion & Framer Motion Micro-Interaction Studio — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/framer-motion-ui-choreographer-pro/) (UX & UI Design, $8.99) — Buy: https://whop.com/checkout/plan_F0bwpJax8zFp2
-- [FIRE & Coast-FIRE Freedom Number Calculator — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/fire-coast-fire-freedom-advisor/) (Finance & Accounting, Free) — Buy: https://whop.com/checkout/plan_2t8I9eiqLzLqE
+- [FIRE & Coast-FIRE Freedom Number Calculator — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/fire-coast-fire-freedom-advisor/) (Finance & Accounting, $4.99) — Buy: https://whop.com/checkout/plan_2t8I9eiqLzLqE
 - [Tactical Empathy & Ackerman Ladder Negotiation Coach — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/chris-voss-tactical-negotiation-advisor/) (Sales & Lead Gen, $7.99) — Buy: https://whop.com/checkout/plan_H92n3OnGvRxCz
 - [CENTS Scalable Business Model & Asset Filter Advisor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/millionaire-fastlane-cents-advisor/) (Business & Operations, $7.99) — Buy: https://whop.com/checkout/plan_0c0vQjzx0i5ls
 - [Market Cycle Pendulum & Second-Level Thinking Advisor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/howard-marks-market-cycle-advisor/) (Trading & Investing, $7.99) — Buy: https://whop.com/checkout/plan_BiTLBCCtn5QQK
-- [TikTok Ad Library & Viral Hook Competitor Spy — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/tiktok-ad-library-competitor-spy/) (Marketing & SEO, Free) — Buy: https://whop.com/checkout/plan_Y9Y7yGGKt9usY
-- [Kinetic Captions & Shorts Auto-Cutter (FFmpeg + ASS) — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/kinetic-captions-ffmpeg-shorts-cutter/) (Image & Video, Free) — Buy: https://whop.com/checkout/plan_6qF7i5GdDxHy2
+- [TikTok Ad Library & Viral Hook Competitor Spy — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/tiktok-ad-library-competitor-spy/) (Marketing & SEO, $4.99) — Buy: https://whop.com/checkout/plan_Y9Y7yGGKt9usY
+- [Kinetic Captions & Shorts Auto-Cutter (FFmpeg + ASS) — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/kinetic-captions-ffmpeg-shorts-cutter/) (Image & Video, $4.99) — Buy: https://whop.com/checkout/plan_6qF7i5GdDxHy2
 - [Video & Game SFX Pack Studio (Cue Sheet + Real WAV) — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/video-game-sfx-pack-studio/) (Image & Video, $5.00) — Buy: https://whop.com/checkout/plan_hWEA7FBZ68AWq
 - [Animated Chart Race & Data Video Maker (HTML to MP4) — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/animated-chart-race-video-maker/) (Image & Video, $7.00) — Buy: https://whop.com/checkout/plan_9M8NHGzKSrs0L
 - [Influencer Finder, Fake-Follower Audit & Pitch Kit — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/influencer-finder-sponsorship-pitch-kit/) (Social Media, $5.00) — Buy: https://whop.com/checkout/plan_RLLBUnIMfZ1sl
-- [Academic Prose Clarity & Journal Style Editor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/academic-prose-clarity-editor/) (Writing & Content, Free) — Buy: https://whop.com/checkout/plan_UHTisuBxgNmd6
-- [Academic Quote & Citation Standards Checker — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/academic-quote-citation-standards/) (Writing & Content, Free) — Buy: https://whop.com/checkout/plan_rM8MNciilPE2q
+- [Academic Prose Clarity & Journal Style Editor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/academic-prose-clarity-editor/) (Writing & Content, $4.99) — Buy: https://whop.com/checkout/plan_UHTisuBxgNmd6
+- [Academic Quote & Citation Standards Checker — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/academic-quote-citation-standards/) (Writing & Content, $4.99) — Buy: https://whop.com/checkout/plan_rM8MNciilPE2q
 - [Academic Facts & Primary Source Researcher — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/academic-facts-source-researcher/) (Research & Analysis, $5.99) — Buy: https://whop.com/checkout/plan_5voiRukThdnqg
 - [Academic Argumentation Defender & Reviewer-2 Lab — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/academic-argument-defender/) (Research & Analysis, $7.99) — Buy: https://whop.com/checkout/plan_nes4wI7hw6VQx
 - [Back Up Academic Claims with Real Evidence — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/academic-claim-evidence-backer/) (Research & Analysis, $9.99) — Buy: https://whop.com/checkout/plan_SPWrdZ4JrN84o
-- [MATLAB Formula to LaTeX & Nomenclature Builder — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/matlab-formula-latex-translator/) (Technical Documentation, Free) — Buy: https://whop.com/checkout/plan_De62gRwaWU9yj
+- [MATLAB Formula to LaTeX & Nomenclature Builder — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/matlab-formula-latex-translator/) (Technical Documentation, $4.99) — Buy: https://whop.com/checkout/plan_De62gRwaWU9yj
 - [MATLAB Formula Verifier & Dimensional Unit Auditor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/matlab-equation-bug-unit-auditor/) (Code Quality & Review, $6.99) — Buy: https://whop.com/checkout/plan_rrtOc6gwpcf3c
-- [Thesis Data Table to Didactic Chart Blueprint — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/thesis-table-to-didactic-chart-architect/) (Research & Analysis, Free) — Buy: https://whop.com/checkout/plan_9vk1XtjoqXRqx
+- [Thesis Data Table to Didactic Chart Blueprint — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/thesis-table-to-didactic-chart-architect/) (Research & Analysis, $4.99) — Buy: https://whop.com/checkout/plan_9vk1XtjoqXRqx
 - [Data Table to Didactic Thesis Figures (SVG & MATLAB) — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/didactic-thesis-figure-studio/) (Research & Analysis, $9.99) — Buy: https://whop.com/checkout/plan_Jrbfl8YHkaMWD
 - [Lean 4 Formal Claim & Proof Rigor Checker — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/lean4-claim-rigor-checker/) (Code Quality & Review, $8.99) — Buy: https://whop.com/checkout/plan_1xoJPUnHkxFbT
 - [MATLAB Formula & Parameter Sweep Didactic Plot Lab — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/matlab-formula-plot-didactic-lab/) (Research & Analysis, $7.99) — Buy: https://whop.com/checkout/plan_gjD6d0Ws2sIrO
-- [AI Draft, Pitch Deck & Report Fact-Checker — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/ai-draft-report-fact-checker/) (Research & Analysis, Free) — Buy: https://whop.com/checkout/plan_wrgheySmURD79
+- [AI Draft, Pitch Deck & Report Fact-Checker — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/ai-draft-report-fact-checker/) (Research & Analysis, $4.99) — Buy: https://whop.com/checkout/plan_wrgheySmURD79
 - [Roblox Luau Systems & Anti-Exploit Auditor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/roblox-luau-systems-exploit-auditor/) (Game Development, $5.00) — Buy: https://whop.com/checkout/plan_z8rDwoFsupOld
 - [LinkedIn & Instagram Carousel Studio (PDF + PNG) — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/linkedin-instagram-carousel-studio/) (Social Media, $5.00) — Buy: https://whop.com/checkout/plan_2YiX1hezScrMs
 - [Interactive Product Demo Tour Builder (HTML) — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/interactive-product-demo-tour-builder/) (Frontend & Web Apps, $7.00) — Buy: https://whop.com/checkout/plan_yebApJNZpTazW
 - [n8n AI Agent Workflow Architect (Importable JSON) — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/n8n-ai-agent-workflow-json-architect/) (Workflow Automation, $6.00) — Buy: https://whop.com/checkout/plan_bRlzFYWXlG8nt
-- [Blood Idiom & Rust-to-Blood Syntax Auditor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/blood-idiom-rust-migrator/) (Code Quality & Review, Free) — Buy: https://whop.com/checkout/plan_KEFanba1lt6fB
+- [Blood Idiom & Rust-to-Blood Syntax Auditor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/blood-idiom-rust-migrator/) (Code Quality & Review, $4.99) — Buy: https://whop.com/checkout/plan_KEFanba1lt6fB
 - [Blood Effects, Caps & Pre-Alpha Security Auditor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/blood-effects-security-cap-auditor/) (Security, $7.99) — Buy: https://whop.com/checkout/plan_sJ7zRONA2Azhs
 - [Blood Verify, Property & Deterministic Test Architect — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/blood-verify-test-architect/) (Testing & Debugging, $9.99) — Buy: https://whop.com/checkout/plan_U1GRRzJfv538O
 - [5-Pillar SEO & AI Search (GEO) Master Auditor — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/five-pillar-seo-geo-master-auditor/) (Marketing & Creative, $5.99) — Buy: https://whop.com/checkout/plan_CV8Qlv7bXOhhI
 - [Radical-Honesty Sales Call & Dark-Pattern Closer — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/radical-honesty-sales-ethics-closer-auditor/) (Sales & Lead Gen, $5.00) — Buy: https://whop.com/checkout/plan_mB7WxJpQ8uVWI
 - [10 Marketing Principles & Price-Framing Lab — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/ten-marketing-principles-price-framing-lab/) (Marketing & Creative, $5.00) — Buy: https://whop.com/checkout/plan_kwevCfXQG2TFh
-- [Social Authority Frameworks: AIDA, STAR, SCQA & HEAR — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/social-authority-content-framework-router/) (Marketing & Creative, Free) — Buy: https://whop.com/checkout/plan_wjSBtlnGO0Rme
-- [Scope Lock: Brief & Prompt Triage — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/scope-lock-brief-triage/) (Productivity & Ops, Free) — Buy: https://whop.com/checkout/plan_iKPS737hl8ufU
+- [Social Authority Frameworks: AIDA, STAR, SCQA & HEAR — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/social-authority-content-framework-router/) (Marketing & Creative, $4.99) — Buy: https://whop.com/checkout/plan_wjSBtlnGO0Rme
+- [Scope Lock: Brief & Prompt Triage — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/scope-lock-brief-triage/) (Productivity & Ops, $4.99) — Buy: https://whop.com/checkout/plan_iKPS737hl8ufU
 - [TLA+ Spec Auditor & TLC Trace Decoder — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/tla-plus-model-checking-helper/) (Code Quality & Testing, $2.99) — Buy: https://whop.com/checkout/plan_k17iZLBOaQsEJ
