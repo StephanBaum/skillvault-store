@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Humanize AI Copy &amp; Kill Generic AI Slop — AI Agent Skill | SkillVault Studio</title>
+<meta name="description" content="KILL AI SLOP COPY Works in Claude Code, Cursor, Codex, Gemini &amp; OpenClaw.">
+<link rel="canonical" href="https://stephanbaum.github.io/skillvault-store/skills/anti-slop-prompt-copy-humanizer/">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="SkillVault Studio">
+<meta property="og:title" content="Humanize AI Copy &amp; Kill Generic AI Slop — AI Agent Skill | SkillVault Studio">
+<meta property="og:description" content="KILL AI SLOP COPY Works in Claude Code, Cursor, Codex, Gemini &amp; OpenClaw.">
+<meta property="og:url" content="https://stephanbaum.github.io/skillvault-store/skills/anti-slop-prompt-copy-humanizer/">
+<meta property="og:image" content="https://stephanbaum.github.io/skillvault-store/assets/anti-slop-prompt-copy-humanizer-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Humanize AI Copy &amp; Kill Generic AI Slop — AI Agent Skill | SkillVault Studio">
+<meta name="twitter:description" content="KILL AI SLOP COPY Works in Claude Code, Cursor, Codex, Gemini &amp; OpenClaw.">
+<meta name="twitter:image" content="https://stephanbaum.github.io/skillvault-store/assets/anti-slop-prompt-copy-humanizer-cover.jpg">
+<style>
+:root{--bg:#0A0C10;--surface:#11151C;--surface2:#171C26;--border:#232A36;--text:#F4F6FA;--muted:#9CA6B8;--accent:#38BDF8;--accent2:#10B981;--gold:#F59E0B}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header.nav{position:sticky;top:0;z-index:20;background:rgba(10,12,16,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em;font-size:1.05rem}
+.brand-dot{width:10px;height:10px;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.nav-links{display:flex;align-items:center;gap:16px;font-size:.9rem;color:var(--muted)}
+.nav-links a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:600;font-size:.92rem;border:1px solid transparent;cursor:pointer;transition:transform .12s ease,opacity .12s ease,border-color .12s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:linear-gradient(135deg,#0EA5E9,#2563EB);color:#fff}
+.btn-green{background:linear-gradient(135deg,#10B981,#059669);color:#04150F}
+.btn-ghost{background:var(--surface2);color:var(--text);border-color:var(--border)}
+.btn-ghost:hover{border-color:#3B4659}
+.hero{padding:64px 0 42px;border-bottom:1px solid var(--border)}
+.badge-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.pill{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;font-size:.76rem;font-weight:600;background:var(--surface2);border:1px solid var(--border);color:#D5DCE8}
+.pill-accent{border-color:rgba(56,189,248,.4);color:#7DD3FC;background:rgba(56,189,248,.08)}
+.pill-free{border-color:rgba(16,185,129,.4);color:#6EE7B7;background:rgba(16,185,129,.08)}
+h1{font-size:clamp(2rem,4vw,3.1rem);line-height:1.1;letter-spacing:-.035em;margin:0 0 16px}
+.sub{font-size:1.08rem;color:var(--muted);max-width:740px;margin:0 0 26px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.cli-box{margin-top:22px;display:inline-flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86rem;color:#E2E8F0;max-width:100%;overflow-x:auto}
+.controls{padding:28px 0 16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.search-input{flex:1;min-width:240px;max-width:440px;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:11px 14px;color:var(--text);font-size:.95rem;outline:none}
+.search-input:focus{border-color:var(--accent)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tab{background:var(--surface);color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:7px 14px;font-size:.82rem;font-weight:600;cursor:pointer}
+.tab.active,.tab:hover{color:var(--text);border-color:var(--accent);background:rgba(56,189,248,.1)}
+.section-title{font-size:1.4rem;letter-spacing:-.02em;margin:28px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.section-count{color:var(--muted);font-size:.9rem;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px;margin-bottom:44px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s ease,transform .15s ease}
+.card:hover{border-color:#384459;transform:translateY(-2px)}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#07090C;display:block;border-bottom:1px solid var(--border)}
+.card-body{padding:16px;display:flex;flex-direction:column;flex:1;gap:10px}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.76rem;color:var(--muted)}
+.card-title{font-size:1.02rem;font-weight:700;line-height:1.3;letter-spacing:-.015em;margin:0}
+.card-desc{font-size:.87rem;color:var(--muted);margin:0;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:10px;border-top:1px solid var(--border)}
+.price{font-size:1.08rem;font-weight:800;letter-spacing:-.02em}
+.price strike{font-size:.82rem;color:var(--muted);font-weight:500;margin-right:6px}
+.detail-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:32px;padding:36px 0 60px;align-items:start}
+@media(max-width:900px){.detail-grid{grid-template-columns:1fr}}
+.crumb{font-size:.85rem;color:var(--muted);padding:20px 0 0}
+.crumb a:hover{color:var(--text)}
+.cover-lg{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--border);display:block;background:#07090C;margin-bottom:24px}
+.buy-card{position:sticky;top:84px;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.buy-price{font-size:2.1rem;font-weight:800;letter-spacing:-.03em}
+.buy-save{color:#6EE7B7;font-size:.88rem;font-weight:600}
+.prose h2{font-size:1.28rem;margin:26px 0 10px;letter-spacing:-.02em}
+.prose h3{font-size:1.04rem;margin:18px 0 8px}
+.prose p,.prose li{color:#CBD5E1;font-size:.96rem}
+.prose ul{padding-left:20px;margin:8px 0 14px}
+.prose code{background:var(--surface2);border:1px solid var(--border);padding:2px 6px;border-radius:6px;font-size:.86em;color:#7DD3FC}
+.prose blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:8px 14px;background:var(--surface);border-radius:0 8px 8px 0;color:var(--muted);font-size:.9rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.75rem;color:var(--muted);background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:3px 8px}
+footer{border-top:1px solid var(--border);padding:34px 0;color:var(--muted);font-size:.85rem}
+.foot-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.hidden{display:none!important}
+</style>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Product","name":"Humanize AI Copy & Kill Generic AI Slop — AI Agent Skill","description":"KILL AI SLOP COPY Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.","image":"https://stephanbaum.github.io/skillvault-store/assets/anti-slop-prompt-copy-humanizer-cover.jpg","sku":"anti-slop-prompt-copy-humanizer","brand":{"@type":"Brand","name":"SkillVault Studio"},"category":"Writing & Content","offers":{"@type":"Offer","url":"https://whop.com/checkout/plan_DXyYNg5noHfd1","priceCurrency":"USD","price":"0.00","availability":"https://schema.org/InStock"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://stephanbaum.github.io/skillvault-store/"},{"@type":"ListItem","position":2,"name":"Writing & Content","item":"https://stephanbaum.github.io/skillvault-store/#skills"},{"@type":"ListItem","position":3,"name":"Humanize AI Copy & Kill Generic AI Slop — AI Agent Skill","item":"https://stephanbaum.github.io/skillvault-store/skills/anti-slop-prompt-copy-humanizer/"}]}]</script>
+</head>
+<body>
+<header class="nav"><div class="wrap nav-inner">
+  <a class="brand" href="../../index.html"><span class="brand-dot"></span>SkillVault Studio</a>
+  <nav class="nav-links">
+    <a href="../../index.html#bundles">Bundles</a>
+    <a href="../../index.html#skills">All Skills</a>
+    <a href="https://github.com/StephanBaum/skillvault-free-skills" target="_blank" rel="noopener">18 Free (MIT)</a>
+    <a class="btn btn-primary" style="padding:7px 13px;font-size:.82rem" href="https://whop.com/brussobaum-de/" target="_blank" rel="noopener">Whop Store</a>
+  </nav>
+</div></header>
+<main class="wrap">
+<div class="crumb"><a href="../../index.html">SkillVault Studio</a> &rsaquo; <a href="../../index.html#skills">Writing &amp; Content</a> &rsaquo; anti-slop-prompt-copy-humanizer</div>
+<div class="detail-grid">
+  <div>
+    <img class="cover-lg" src="../../assets/anti-slop-prompt-copy-humanizer-cover.jpg" alt="Humanize AI Copy &amp; Kill Generic AI Slop — AI Agent Skill" loading="eager">
+    <div class="badge-row">
+      <span class="pill pill-free">Free MIT Lead Magnet</span>
+      <span class="pill">Writing &amp; Content</span>
+      <span class="pill">Zero Vendor Lock-In</span>
+    </div>
+    <h1 style="font-size:clamp(1.7rem,3vw,2.35rem)">Humanize AI Copy &amp; Kill Generic AI Slop — AI Agent Skill</h1>
+    <div class="prose"><p><strong>KILL AI SLOP COPY</strong></p>
+<p>Turns stiff AI-generated drafts into natural, register-accurate prose. Auto-detects academic, technical, marketing, or conversational tone, strips 50+ universal and academic AI clichés, hedge stacks, and em-dash clutter, protects citations and domain terms, and returns a calibrated 0–100 Human Voice Score plus a ready-to-paste rewrite.</p>
+<p><strong>Built for:</strong> Writers, researchers, marketers, founders, and developers who want robotic AI drafts turned into crisp, natural prose calibrated to academic, technical, marketing, or everyday registers.</p>
+<h2>What You Get</h2>
+<ul>
+<li>Adapts scoring for academic, technical, marketing, or casual prose</li>
+<li>Strips fifty-plus universal and scholarly AI clichés and buzzwords</li>
+<li>Collapses stacked hedges, bloated verbiage, and excess em-dashes</li>
+<li>Protects verified facts, citations, numbers, links, and domain terms</li>
+<li>Returns a clean copy-paste rewrite matched to your exact register</li>
+</ul>
+<h2>Works Everywhere (Zero Vendor Lock-In)</h2>
+<ul>
+<li><strong>Compatible Agents:</strong> Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and ChatGPT</li>
+<li><strong>Flexible Execution:</strong> Runs offline (<code>$0.00</code> deterministic engine), with your own BYOK <code>.env</code> API keys, or with any standard MCP server you already connect</li>
+<li><strong>No Subscriptions Required:</strong> One-time download, full source access, copy straight into your skills folder</li>
+</ul>
+<h2>3-Step Quick Start</h2>
+<p class="step-line">1. Unzip the downloaded package.</p>
+<p class="step-line">2. Copy <code>anti-slop-prompt-copy-humanizer/</code> into <code>~/.claude/skills/</code>, <code>.cursor/skills/</code>, <code>~/.codex/skills/</code>, or <code>~/.openclaw/skills/</code>.</p>
+<p class="step-line">3. Ask your agent to run the workflow (e.g., <em>&quot;Humanize this academic abstract and keep every citation and statistical term intact&quot;</em>).</p>
+<h2>Example Output Snapshot</h2>
+<blockquote>REGISTER: academic | BEFORE: 27/100 (HEAVY_AI_SLOP) -&gt; AFTER: 100/100 (PASS_HUMAN) | Removed academic AI tells, stacked hedges, and wordy filler while keeping citation (Smith et al., 2024) and formal tone | Clean Rewrite: This study examines the relationship between transit subsidies and commuter retention (Smith et al., 2024).</blockquote>
+<h2>FAQ</h2>
+<p><strong>Does it turn academic papers into casual marketing copy?</strong></p>
+<p>No. Academic mode auto-detects scholarly drafts, preserves formal tone, citations, and terms like robust standard errors or In conclusion, and allows up to 40% passive voice.</p>
+<p><strong>Will it change my facts, citations, or numbers?</strong></p>
+<p>No. The skill locks every verified number, citation, link, equation, and code snippet while only fixing voice, clichés, hedges, and bloat.</p>
+<p><strong>Do I need any installs or API keys?</strong></p>
+<p>No. Paste any draft directly in chat and it works immediately at $0.00.</p>
+<p><strong>Scope &amp; Boundaries:</strong> Focused on editorial clarity, concision, and natural register — not designed to bypass academic integrity or plagiarism policies. Does not invent missing proof, citations, or statistics.</p>
+<p><strong>Search Topics:</strong> humanize-ai, humanize-writing, anti-slop, academic-writing-editor, remove-ai-tone, copy-editing, rewrite-draft, human-voice-score</p>
+<blockquote>Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.</blockquote></div>
+  </div>
+  <aside class="buy-card">
+    <div class="buy-price">Free</div>
+    
+    <a class="btn btn-green" href="https://whop.com/checkout/plan_DXyYNg5noHfd1" target="_blank" rel="noopener">Get Free Download on Whop</a>
+    
+    <div class="cli-box" style="margin-top:4px;font-size:.78rem">npx skills add StephanBaum/skillvault-free-skills</div>
+    <a class="btn btn-ghost" href="../../bundles/skillvault-all-access/">Or Get All 103 Skills for $49</a>
+    <div style="border-top:1px solid var(--border);padding-top:12px;font-size:.84rem;color:var(--muted)">
+      <div style="margin-bottom:6px"><strong style="color:var(--text)">Instant ZIP Delivery</strong> via Whop checkout</div>
+      <div style="margin-bottom:6px"><strong style="color:var(--text)">Works in:</strong> Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, ChatGPT</div>
+      <div><strong style="color:var(--text)">Runtime:</strong> Offline $0.00 default + optional BYOK <code>.env</code> / MCP</div>
+    </div>
+    <div class="tag-row"><span class="tag">#humanize-ai</span><span class="tag">#humanize-writing</span><span class="tag">#anti-slop</span><span class="tag">#academic-writing-editor</span><span class="tag">#remove-ai-tone</span><span class="tag">#copy-editing</span><span class="tag">#rewrite-draft</span><span class="tag">#human-voice-score</span></div>
+  </aside>
+</div></main>
+<footer><div class="wrap foot-inner">
+  <div><strong>SkillVault Studio</strong> — 103 Zero-Lock-In AI Agent Skills for Claude Code, Cursor, Codex CLI, Gemini CLI &amp; OpenClaw.</div>
+  <div><a href="https://whop.com/brussobaum-de/" target="_blank" rel="noopener">Whop Store</a> · <a href="https://github.com/StephanBaum/skillvault-free-skills" target="_blank" rel="noopener">GitHub Free Skills</a> · <a href="../../llms.txt">llms.txt</a> · <a href="../../sitemap.xml">sitemap.xml</a></div>
+</div></footer>
+</body>
+</html>
