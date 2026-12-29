@@ -138,10 +138,10 @@ footer{border-top:1px solid var(--border);padding:34px 0;color:var(--muted);font
 <p><strong>Built for:</strong> Active swing traders, portfolio analysts, and multi-asset researchers evaluating Stocks, Crypto, Gold, Oil, Forex, and Indices with strict invalidation levels.</p>
 <h2>What You Get</h2>
 <ul>
-<li>Verified <code>SKILL.md</code> workflow ready to drop into any modern AI coding agent</li>
-<li>Deterministic zero-dependency scripts (<code>scripts/multi-asset-signal-engine.js</code>)</li>
-<li>1 curated reference guide and structured templates</li>
-<li>Verdict-first, anti-waterfall outputs designed to save tokens and time</li>
+<li>Computes EMA-9/21 crossovers, RSI-14 momentum, and ATR-14 volatility stops</li>
+<li>Ranks multi-asset setups across Stocks, Crypto, Gold, Oil, and Forex by R:R</li>
+<li>Flags explicit price invalidation triggers before entry decisions</li>
+<li>Exports a clean signal board and ranked watchlist spreadsheet offline</li>
 </ul>
 <h2>Works Everywhere (Zero Vendor Lock-In)</h2>
 <ul>
@@ -153,7 +153,17 @@ footer{border-top:1px solid var(--border);padding:34px 0;color:var(--muted);font
 <p class="step-line">1. Unzip the downloaded package.</p>
 <p class="step-line">2. Copy <code>multi-asset-trading-signal-desk/</code> into <code>~/.claude/skills/</code>, <code>.cursor/skills/</code>, <code>~/.codex/skills/</code>, or <code>~/.openclaw/skills/</code>.</p>
 <p class="step-line">3. Ask your agent to run the workflow (e.g., <em>&quot;Score NVDA, BTC-USD, Gold, and EUR-USD OHLCV series with exact invalidation levels and 2R targets.&quot;</em>).</p>
-<p><strong>Search Topics:</strong> trading-investing, claude-code, cursor, ai-agent-skill, skill-md</p>
+<h2>Example Output Snapshot</h2>
+<blockquote>Verdict: 2 High-Conviction Setups (R:R &gt;= 2.2) · 1 Invalidated · Full signal board and CSV saved to ./signal-desk-output/.</blockquote>
+<h2>FAQ</h2>
+<p><strong>Does this require paid market data keys or brokerage connections?</strong></p>
+<p>No. All indicator and risk-invalidation calculations run 100% offline at $0.00 on your supplied OHLCV data.</p>
+<p><strong>Does it execute trades automatically?</strong></p>
+<p>Never. It outputs educational technical diagnostics, stop/target math, and invalidation levels for human review.</p>
+<p><strong>What deliverables are created?</strong></p>
+<p>A verdict-first summary in chat plus signal-board.md, signals-ranked.csv, and signal-audit.json in ./signal-desk-output/.</p>
+<p><strong>Scope &amp; Boundaries:</strong> Educational diagnostics only — not financial advice or automated trade execution; requires user-supplied OHLCV series.</p>
+<p><strong>Search Topics:</strong> multi-asset-trading-signals, stock-crypto-gold-forex, atr-stop-loss-calculator, ema-crossover-rsi-scanner, reward-to-risk-ratio, invalidation-level-audit, ohlcv-technical-analysis, swing-trading-signal-desk</p>
 <blockquote>Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.</blockquote></div>
   </div>
   <aside class="buy-card">
@@ -171,7 +181,7 @@ footer{border-top:1px solid var(--border);padding:34px 0;color:var(--muted);font
       <div style="margin-bottom:6px"><strong style="color:var(--text)">Works in:</strong> Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, ChatGPT</div>
       <div><strong style="color:var(--text)">Runtime:</strong> Offline $0.00 default + optional BYOK <code>.env</code> / MCP</div>
     </div>
-    <div class="tag-row"><span class="tag">#trading-investing</span><span class="tag">#claude-code</span><span class="tag">#cursor</span><span class="tag">#ai-agent-skill</span><span class="tag">#skill-md</span></div>
+    <div class="tag-row"><span class="tag">#multi-asset-trading-signals</span><span class="tag">#stock-crypto-gold-forex</span><span class="tag">#atr-stop-loss-calculator</span><span class="tag">#ema-crossover-rsi-scanner</span><span class="tag">#reward-to-risk-ratio</span><span class="tag">#invalidation-level-audit</span><span class="tag">#ohlcv-technical-analysis</span><span class="tag">#swing-trading-signal-desk</span></div>
   </aside>
 </div></main>
 <footer><div class="wrap foot-inner">

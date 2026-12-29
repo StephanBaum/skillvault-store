@@ -905,24 +905,19 @@
 - URL: https://stephanbaum.github.io/skillvault-store/skills/multi-asset-trading-signal-desk/
 - Buy Instant ZIP: https://whop.com/checkout/plan_wfHq7a28nUqBb
 - Summary: Deterministic multi-asset signals & strict invalidation levels. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
-- Tags: trading-investing, claude-code, cursor, ai-agent-skill, skill-md
+- Tags: multi-asset-trading-signals, stock-crypto-gold-forex, atr-stop-loss-calculator, ema-crossover-rsi-scanner, reward-to-risk-ratio, invalidation-level-audit, ohlcv-technical-analysis, swing-trading-signal-desk
 
 ### Autonomous PR Code Reviewer & Security Gatekeeper — AI Agent Skill ($9.99)
 - Category: Code Quality & Review
 - URL: https://stephanbaum.github.io/skillvault-store/skills/autonomous-pr-code-reviewer/
 - Buy Instant ZIP: https://whop.com/checkout/plan_58qCjTw1wxC2R
 - Summary: Catch leaked keys, SQLi, XSS & silent catches before merge. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
-- Tags: code-quality-review, claude-code, cursor, ai-agent-skill, skill-md
+- Tags: pr-code-reviewer, pull-request-security-audit, git-diff-scanner, sqli-xss-secret-detector, ai-code-review-gatekeeper, pre-merge-security-check, empty-catch-block-linter, test-coverage-regression
 
 ### DESIGN.md Brand System & WCAG Token Architect — AI Agent Skill ($9.99)
 - Category: UX & UI Design
 - URL: https://stephanbaum.github.io/skillvault-store/skills/design-md-brand-system-architect/
 - Buy Instant ZIP: https://whop.com/checkout/plan_UInBeJgU11EeH
 - Summary: Generate WCAG-verified DESIGN.md brand systems for AI agents. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
-- Tags: ux-ui-design, claude-code, cursor, ai-agent-skill, skill-md
+- Tags: design-md-generator, wcag-contrast-checker, brand-design-tokens, anti-ai-slop-ui, accessibility-color-audit, claude-code-design-system, cursor-ui-style-guide, design-system-architect
 
-
-## Free Live Interactive Browser Tools (Zero Setup)
-- [Free Live 5-Pillar SEO & AI Search (GEO) HTML Auditor](https://stephanbaum.github.io/skillvault-store/tools/seo-geo-auditor/) — Paste any webpage HTML for an instant 0-100 SEO & AI Search (GEO) score: checks meta tags, canonicals, JSON-LD syntax, AI bot blockers, and FAQPage/AEO readiness in your browser.
-- [Free Live HTML to Elementor Pro Flexbox JSON Converter](https://stephanbaum.github.io/skillvault-store/tools/elementor-json-cloner/) — Convert any HTML landing page into valid Elementor Pro 0.4 Flexbox Container JSON directly in your browser. Extracts hex colors, font families, headings, images, and CTA buttons.
-- [Free Live SRE Incident MTTR, SLA Budget Burn & Blameless Linter](https://stephanbaum.github.io/skillvault-store/tools/sre-postmortem-calculator/) — Calculate exact MTTD, MTTA, MTTR, and monthly 99.9% / 99.99% SLA error-budget burn percentage while linting incident notes for blamey language — instant Markdown postmortem.

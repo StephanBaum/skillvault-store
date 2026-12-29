@@ -138,10 +138,10 @@ footer{border-top:1px solid var(--border);padding:34px 0;color:var(--muted);font
 <p><strong>Built for:</strong> Software engineers, tech leads, and DevSecOps teams reviewing pull requests for leaked secrets, SQLi/XSS sinks, unsafe exec/eval, empty catches, and missing test coverage.</p>
 <h2>What You Get</h2>
 <ul>
-<li>Verified <code>SKILL.md</code> workflow ready to drop into any modern AI coding agent</li>
-<li>Deterministic zero-dependency scripts (<code>scripts/pr-diff-auditor.js</code>)</li>
-<li>1 curated reference guide and structured templates</li>
-<li>Verdict-first, anti-waterfall outputs designed to save tokens and time</li>
+<li>Scans added PR lines for leaked keys, SQL interpolation, and XSS sinks</li>
+<li>Catches unsafe eval or shell execution patterns and silent empty catch blocks</li>
+<li>Flags production code changes shipped without matching test updates</li>
+<li>Outputs an unambiguous APPROVE, REQUEST_CHANGES, or BLOCK_SECURITY verdict</li>
 </ul>
 <h2>Works Everywhere (Zero Vendor Lock-In)</h2>
 <ul>
@@ -153,7 +153,17 @@ footer{border-top:1px solid var(--border);padding:34px 0;color:var(--muted);font
 <p class="step-line">1. Unzip the downloaded package.</p>
 <p class="step-line">2. Copy <code>autonomous-pr-code-reviewer/</code> into <code>~/.claude/skills/</code>, <code>.cursor/skills/</code>, <code>~/.codex/skills/</code>, or <code>~/.openclaw/skills/</code>.</p>
 <p class="step-line">3. Ask your agent to run the workflow (e.g., <em>&quot;Review this pull request diff for security vulnerabilities, leaked keys, and missing test coverage.&quot;</em>).</p>
-<p><strong>Search Topics:</strong> code-quality-review, claude-code, cursor, ai-agent-skill, skill-md</p>
+<h2>Example Output Snapshot</h2>
+<blockquote>Verdict: BLOCK_SECURITY (Risk 84/100) · 2 Critical (SQL interpolation, hardcoded key) · 1 High (missing tests) · Saved to ./pr-review-output/.</blockquote>
+<h2>FAQ</h2>
+<p><strong>Does this send my source code to external servers?</strong></p>
+<p>Never. Everything runs 100% locally offline at $0.00 with zero external network calls or API keys.</p>
+<p><strong>Does it modify or auto-commit to my repository?</strong></p>
+<p>No. Source files are strictly read-only; review reports save into ./pr-review-output/.</p>
+<p><strong>What findings trigger a BLOCK_SECURITY verdict?</strong></p>
+<p>Hardcoded secrets, SQL string interpolation, raw XSS sinks, unsafe eval/shell exec, and critical security regressions.</p>
+<p><strong>Scope &amp; Boundaries:</strong> Performs deterministic static diff scanning and does not replace runtime penetration testing or full CI test execution.</p>
+<p><strong>Search Topics:</strong> pr-code-reviewer, pull-request-security-audit, git-diff-scanner, sqli-xss-secret-detector, ai-code-review-gatekeeper, pre-merge-security-check, empty-catch-block-linter, test-coverage-regression</p>
 <blockquote>Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.</blockquote></div>
   </div>
   <aside class="buy-card">
@@ -171,7 +181,7 @@ footer{border-top:1px solid var(--border);padding:34px 0;color:var(--muted);font
       <div style="margin-bottom:6px"><strong style="color:var(--text)">Works in:</strong> Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, ChatGPT</div>
       <div><strong style="color:var(--text)">Runtime:</strong> Offline $0.00 default + optional BYOK <code>.env</code> / MCP</div>
     </div>
-    <div class="tag-row"><span class="tag">#code-quality-review</span><span class="tag">#claude-code</span><span class="tag">#cursor</span><span class="tag">#ai-agent-skill</span><span class="tag">#skill-md</span></div>
+    <div class="tag-row"><span class="tag">#pr-code-reviewer</span><span class="tag">#pull-request-security-audit</span><span class="tag">#git-diff-scanner</span><span class="tag">#sqli-xss-secret-detector</span><span class="tag">#ai-code-review-gatekeeper</span><span class="tag">#pre-merge-security-check</span><span class="tag">#empty-catch-block-linter</span><span class="tag">#test-coverage-regression</span></div>
   </aside>
 </div></main>
 <footer><div class="wrap foot-inner">

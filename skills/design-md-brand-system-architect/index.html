@@ -138,10 +138,10 @@ footer{border-top:1px solid var(--border);padding:34px 0;color:var(--muted);font
 <p><strong>Built for:</strong> Frontend engineers, indie founders, and UI designers locking consistent brand tokens, WCAG AA/AAA contrast ratios, and a strict DESIGN.md contract for AI coding agents.</p>
 <h2>What You Get</h2>
 <ul>
-<li>Verified <code>SKILL.md</code> workflow ready to drop into any modern AI coding agent</li>
-<li>Deterministic zero-dependency scripts (<code>scripts/design-system-extractor.js</code>)</li>
-<li>1 curated reference guide and structured templates</li>
-<li>Verdict-first, anti-waterfall outputs designed to save tokens and time</li>
+<li>Computes exact WCAG 2.1 AA and AAA contrast ratios across every color pair</li>
+<li>Flags generic AI-slop color gradients and inconsistent spacing or type scales</li>
+<li>Generates a strict DESIGN.md contract for Claude Code, Cursor, and web teams</li>
+<li>Exports clean design tokens and a prioritized contrast fix spreadsheet</li>
 </ul>
 <h2>Works Everywhere (Zero Vendor Lock-In)</h2>
 <ul>
@@ -153,7 +153,17 @@ footer{border-top:1px solid var(--border);padding:34px 0;color:var(--muted);font
 <p class="step-line">1. Unzip the downloaded package.</p>
 <p class="step-line">2. Copy <code>design-md-brand-system-architect/</code> into <code>~/.claude/skills/</code>, <code>.cursor/skills/</code>, <code>~/.codex/skills/</code>, or <code>~/.openclaw/skills/</code>.</p>
 <p class="step-line">3. Ask your agent to run the workflow (e.g., <em>&quot;Audit our dark-mode color tokens for WCAG AA/AAA contrast and generate a strict DESIGN.md + tokens.json.&quot;</em>).</p>
-<p><strong>Search Topics:</strong> ux-ui-design, claude-code, cursor, ai-agent-skill, skill-md</p>
+<h2>Example Output Snapshot</h2>
+<blockquote>Verdict: 14/16 Pairs Pass WCAG AA · 2 Muted Text Fixes Suggested · Saved DESIGN.md, tokens.json &amp; contrast-audit.csv to ./design-system-output/.</blockquote>
+<h2>FAQ</h2>
+<p><strong>Does this require Figma or external API keys?</strong></p>
+<p>No. It runs 100% locally offline at $0.00 directly on your CSS, HTML, or brand config files.</p>
+<p><strong>How are contrast ratios computed?</strong></p>
+<p>Deterministically in local code using the official WCAG 2.1 relative luminance formula (4.5:1 AA normal text, 7:1 AAA).</p>
+<p><strong>What files are generated?</strong></p>
+<p>DESIGN.md, tokens.json, and contrast-audit.csv inside ./design-system-output/.</p>
+<p><strong>Scope &amp; Boundaries:</strong> Audits hex/RGB color pairs and token structures statically; does not render screenshots or test dynamic image-overlay contrast.</p>
+<p><strong>Search Topics:</strong> design-md-generator, wcag-contrast-checker, brand-design-tokens, anti-ai-slop-ui, accessibility-color-audit, claude-code-design-system, cursor-ui-style-guide, design-system-architect</p>
 <blockquote>Independent educational workflow — not affiliated with, sponsored by, or endorsed by any named creator, author, investor, or third-party brand.</blockquote></div>
   </div>
   <aside class="buy-card">
@@ -171,7 +181,7 @@ footer{border-top:1px solid var(--border);padding:34px 0;color:var(--muted);font
       <div style="margin-bottom:6px"><strong style="color:var(--text)">Works in:</strong> Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, ChatGPT</div>
       <div><strong style="color:var(--text)">Runtime:</strong> Offline $0.00 default + optional BYOK <code>.env</code> / MCP</div>
     </div>
-    <div class="tag-row"><span class="tag">#ux-ui-design</span><span class="tag">#claude-code</span><span class="tag">#cursor</span><span class="tag">#ai-agent-skill</span><span class="tag">#skill-md</span></div>
+    <div class="tag-row"><span class="tag">#design-md-generator</span><span class="tag">#wcag-contrast-checker</span><span class="tag">#brand-design-tokens</span><span class="tag">#anti-ai-slop-ui</span><span class="tag">#accessibility-color-audit</span><span class="tag">#claude-code-design-system</span><span class="tag">#cursor-ui-style-guide</span><span class="tag">#design-system-architect</span></div>
   </aside>
 </div></main>
 <footer><div class="wrap foot-inner">
