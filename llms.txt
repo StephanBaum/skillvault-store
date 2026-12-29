@@ -3,9 +3,8 @@
 > 111 production-ready, zero-vendor-lock-in AI agent skills (`SKILL.md` + deterministic Node.js/Python engines) and 20 discounted bundles for Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and ChatGPT.
 
 - Storefront Home: https://stephanbaum.github.io/skillvault-store/
-- Live Whop Storefront (122 Paid Products): https://whop.com/brussobaum-de/products/
-- Live MCP Market Storefront (3 Paid Mega-Suites: $49 / $29 / $29): https://mcpmarket.com/sellers/toptier
-- Open-Source MIT Starter CLI (18 skills): https://github.com/StephanBaum/skillvault-free-skills (`npx skills add StephanBaum/skillvault-free-skills`)
+- Live Whop Storefront (131 Paid .skill & .zip Products): https://whop.com/brussobaum-de/products/
+- Live Free Interactive Browser Tools: https://stephanbaum.github.io/skillvault-store/tools/seo-geo-auditor/
 - Complete Machine-Readable Catalog: https://stephanbaum.github.io/skillvault-store/llms-full.txt
 
 ## Discounted Bundles (20)
@@ -155,8 +154,3 @@
 - [Multi-Asset Stock, Crypto, Gold & Forex Signal Desk — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/multi-asset-trading-signal-desk/) (Trading & Investing, $14.99) — Buy: https://whop.com/checkout/plan_wfHq7a28nUqBb
 - [Autonomous PR Code Reviewer & Security Gatekeeper — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/autonomous-pr-code-reviewer/) (Code Quality & Review, $9.99) — Buy: https://whop.com/checkout/plan_58qCjTw1wxC2R
 - [DESIGN.md Brand System & WCAG Token Architect — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/design-md-brand-system-architect/) (UX & UI Design, $9.99) — Buy: https://whop.com/checkout/plan_UInBeJgU11EeH
-
-## Free Live Interactive Browser Tools (Zero Setup)
-- [Free Live 5-Pillar SEO & AI Search (GEO) HTML Auditor](https://stephanbaum.github.io/skillvault-store/tools/seo-geo-auditor/) — Paste any webpage HTML for an instant 0-100 SEO & AI Search (GEO) score: checks meta tags, canonicals, JSON-LD syntax, AI bot blockers, and FAQPage/AEO readiness in your browser.
-- [Free Live HTML to Elementor Pro Flexbox JSON Converter](https://stephanbaum.github.io/skillvault-store/tools/elementor-json-cloner/) — Convert any HTML landing page into valid Elementor Pro 0.4 Flexbox Container JSON directly in your browser. Extracts hex colors, font families, headings, images, and CTA buttons.
-- [Free Live SRE Incident MTTR, SLA Budget Burn & Blameless Linter](https://stephanbaum.github.io/skillvault-store/tools/sre-postmortem-calculator/) — Calculate exact MTTD, MTTA, MTTR, and monthly 99.9% / 99.99% SLA error-budget burn percentage while linting incident notes for blamey language — instant Markdown postmortem.
