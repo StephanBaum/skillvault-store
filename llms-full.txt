@@ -1,6 +1,6 @@
 # SkillVault Studio — AI Agent Skills & Bundles Catalog
 
-> 103 production-ready, zero-vendor-lock-in AI agent skills (`SKILL.md` + deterministic Node.js/Python engines) and 19 discounted bundles for Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and ChatGPT.
+> 108 production-ready, zero-vendor-lock-in AI agent skills (`SKILL.md` + deterministic Node.js/Python engines) and 20 discounted bundles for Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and ChatGPT.
 
 - Storefront Home: https://stephanbaum.github.io/skillvault-store/
 - Live Whop Storefront (122 Paid Products): https://whop.com/brussobaum-de/products/
@@ -8,7 +8,7 @@
 - Open-Source MIT Starter CLI (18 skills): https://github.com/StephanBaum/skillvault-free-skills (`npx skills add StephanBaum/skillvault-free-skills`)
 - Complete Machine-Readable Catalog: https://stephanbaum.github.io/skillvault-store/llms-full.txt
 
-## Discounted Bundles (19)
+## Discounted Bundles (20)
 
 ### Agency Growth & High-Ticket Sales Pack (6 Skills) — AI Agent Skill Pack ($14.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/agency-growth-pack/
@@ -94,11 +94,17 @@
 - Summary: AI Draft & Pitch Deck Fact-Checker (Free), Roblox Luau Anti-Exploit Auditor, LinkedIn & Instagram Carousel Studio (PDF + PNG), Interactive Product Demo Tour…
 - Tags: viral, builders, automation, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
-### SkillVault Complete All-Access Vault (All 103 Skills) — AI Agent Skill Pack ($49.00)
+### SkillVault Complete All-Access Vault (All 108 Skills) — AI Agent Skill Pack ($49.00)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/
 - Buy Now: https://whop.com/checkout/plan_boiAdv3XEcCXl
 - Summary: Every paid & free SkillVault agent skill with dual-mode BYOK/.env runners, deterministic Node/Python scripts, and lifetime v1 updates.
 - Tags: skillvault, all, access, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
+
+### Pro Engineering, Editorial & AI Ops 5-Pack (5-in-1) — AI Agent Skill Pack ($29.99)
+- URL: https://stephanbaum.github.io/skillvault-store/bundles/high-ticket-pro-workflows-pack/
+- Buy Now: https://whop.com/checkout/plan_IJP3wHeXY4WOU
+- Summary: Five high-demand production skills in one bundle: Novel Editorial Publishing Studio, Webpage to Elementor Pro JSON Cloner, LLM Eval Dataset Builder,…
+- Tags: high, ticket, pro, workflows, pack, ai-agent-bundle, claude-code-skills, cursor-skills
 
 ### Blood Lang Systems, Security & Verify Suite (3-in-1) — AI Agent Skill Pack ($14.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/blood-lang-systems-pack/
@@ -136,7 +142,7 @@
 - [Academic Writing, Citation, MATLAB & Lean 4 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/academic-research-ai-skills/) — Tighten academic prose with zero citation drift, audit APA/MLA/Chicago/IEEE quotes, verify MATLAB dimensional units, build didactic thesis figures, and check Lean 4 proof rigor.
 - [Replace $600/mo in SaaS Subscriptions with One-Time $49 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/replace-saas-subscriptions/) — Stop paying monthly for SEO suites, ad spy tools, CRO agencies, and compliance checklists. Buy 103 deterministic SKILL.md workflows once and own them forever.
 
-## Individual AI Agent Skills (103)
+## Individual AI Agent Skills (108)
 
 ### Lead Audit Sniper — AI Agent Skill ($9.99)
 - Category: Sales & Lead Gen
@@ -858,4 +864,39 @@
 - Buy Instant ZIP: https://whop.com/checkout/plan_k17iZLBOaQsEJ
 - Summary: Decode cryptic TLC counterexamples into minimal state-delta fixes. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
 - Tags: tla, tlaplus, tlc-model-checker, formal-verification, distributed-systems, invariants, deadlock, concurrency
+
+### Novel & Book Editorial Publishing Studio (Pitch to EPUB/KDP) — AI Agent Skill ($19.00)
+- Category: Writing & Content
+- URL: https://stephanbaum.github.io/skillvault-store/skills/novel-publishing-editorial-studio/
+- Buy Instant ZIP: https://whop.com/checkout/plan_9NEqIDqpNOxuO
+- Summary: Take a book from premise to KDP/EPUB with zero continuity drift. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: writing-content, claude-code, cursor, ai-agent-skill, skill-md
+
+### Webpage to Native Elementor Pro JSON Template Cloner — AI Agent Skill ($12.99)
+- Category: Frontend & Web Apps
+- URL: https://stephanbaum.github.io/skillvault-store/skills/webpage-to-elementor-json-cloner/
+- Buy Instant ZIP: https://whop.com/checkout/plan_MYvfjaX6DoAsJ
+- Summary: Clone any HTML landing page into valid Elementor Pro JSON. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: frontend-web-apps, claude-code, cursor, ai-agent-skill, skill-md
+
+### LLM Fine-Tuning & Eval Prompt Dataset Builder (JSONL) — AI Agent Skill ($12.99)
+- Category: LLM Ops & Testing
+- URL: https://stephanbaum.github.io/skillvault-store/skills/llm-eval-dataset-builder/
+- Buy Instant ZIP: https://whop.com/checkout/plan_viO2FMhtgbBv0
+- Summary: Build deduped, PII-free OpenAI & HF JSONL eval datasets offline. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: llm-ops-testing, claude-code, cursor, ai-agent-skill, skill-md
+
+### Blameless SRE Incident Postmortem & Timeline Engine — AI Agent Skill ($9.99)
+- Category: DevOps & Cloud
+- URL: https://stephanbaum.github.io/skillvault-store/skills/sre-incident-postmortem-engine/
+- Buy Instant ZIP: https://whop.com/checkout/plan_IHCQKuk3CBzNw
+- Summary: Exact MTTD/MTTR, SLA burn & blameless postmortems in seconds. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: devops-cloud, claude-code, cursor, ai-agent-skill, skill-md
+
+### Causal Timeline & Multi-Document Event Forensics Engine — AI Agent Skill ($14.99)
+- Category: Research & Analysis
+- URL: https://stephanbaum.github.io/skillvault-store/skills/causal-timeline-forensics-engine/
+- Buy Instant ZIP: https://whop.com/checkout/plan_ESKBgtckWjad4
+- Summary: Detect causal paradoxes & date conflicts across multi-doc timelines. Works in Claude Code, Cursor, Codex, Gemini & OpenClaw.
+- Tags: research-analysis, claude-code, cursor, ai-agent-skill, skill-md
 

@@ -1,6 +1,6 @@
 # SkillVault Studio — AI Agent Skills & Bundles Catalog
 
-> 103 production-ready, zero-vendor-lock-in AI agent skills (`SKILL.md` + deterministic Node.js/Python engines) and 19 discounted bundles for Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and ChatGPT.
+> 108 production-ready, zero-vendor-lock-in AI agent skills (`SKILL.md` + deterministic Node.js/Python engines) and 20 discounted bundles for Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and ChatGPT.
 
 - Storefront Home: https://stephanbaum.github.io/skillvault-store/
 - Live Whop Storefront (122 Paid Products): https://whop.com/brussobaum-de/products/
@@ -8,7 +8,7 @@
 - Open-Source MIT Starter CLI (18 skills): https://github.com/StephanBaum/skillvault-free-skills (`npx skills add StephanBaum/skillvault-free-skills`)
 - Complete Machine-Readable Catalog: https://stephanbaum.github.io/skillvault-store/llms-full.txt
 
-## Discounted Bundles (19)
+## Discounted Bundles (20)
 
 - [Agency Growth & High-Ticket Sales Pack (6 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/agency-growth-pack/) — $14.99 — Buy: https://whop.com/checkout/plan_wia6MuVpUFaMb
 - [Executive Ops, Legal, Strategy & Compliance Pack (6 Skills)](https://stephanbaum.github.io/skillvault-store/bundles/executive-ops-pack/) — $14.99 — Buy: https://whop.com/checkout/plan_jPnrEkh9usRE3
@@ -24,7 +24,8 @@
 - [Wealth Legends Complete Vault — 9 Advisors + Board (10 Skills)](https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-complete-9-pack/) — $24.99 — Buy: https://whop.com/checkout/plan_YTemyGFUFTFDg
 - [Viral Creator, Video & Sponsorship Pack (5 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/viral-creator-media-pack/) — $12.99 — Buy: https://whop.com/checkout/plan_UenG8WikNOXz9
 - [Viral Builders, Roblox, Carousels & n8n Pack (5 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/viral-builders-automation-pack/) — $14.99 — Buy: https://whop.com/checkout/plan_MyuHf2e8cI2mo
-- [SkillVault Complete All-Access Vault (All 103 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/) — $49.00 — Buy: https://whop.com/checkout/plan_boiAdv3XEcCXl
+- [SkillVault Complete All-Access Vault (All 108 Skills) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/) — $49.00 — Buy: https://whop.com/checkout/plan_boiAdv3XEcCXl
+- [Pro Engineering, Editorial & AI Ops 5-Pack (5-in-1) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/high-ticket-pro-workflows-pack/) — $29.99 — Buy: https://whop.com/checkout/plan_IJP3wHeXY4WOU
 - [Blood Lang Systems, Security & Verify Suite (3-in-1) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/blood-lang-systems-pack/) — $14.99 — Buy: https://whop.com/checkout/plan_RDbLKnj93lZJc
 - [Academic Writing & Evidence Suite (5-in-1) — AI Agent Skill Pack](https://stephanbaum.github.io/skillvault-store/bundles/academic-writing-evidence-pack/) — $16.99 — Buy: https://whop.com/checkout/plan_8QqnYKn27egRe
 - [Academic STEM Formulas, Thesis Visuals & Lean 4 Pack (6-in-1)](https://stephanbaum.github.io/skillvault-store/bundles/stem-formulas-visuals-lean-pack/) — $19.99 — Buy: https://whop.com/checkout/plan_wCzyue5G2cEis
@@ -33,7 +34,7 @@
 ## High-Intent Guides & Category Pages
 
 - [Best Claude Code Skills (2026) — 103 Production SKILL.md Workflows](https://stephanbaum.github.io/skillvault-store/best-claude-code-skills/) — 12 curated skills
-- [Best Cursor AI Agent Skills — Deterministic Local Scripts & Zero Lock-In](https://stephanbaum.github.io/skillvault-store/best-cursor-agent-skills/) — 15 curated skills
+- [Best Cursor AI Agent Skills — Deterministic Local Scripts & Zero Lock-In](https://stephanbaum.github.io/skillvault-store/best-cursor-agent-skills/) — 18 curated skills
 - [Meta Ads AI Agent Skills — Competitor Spy, ROAS Audit & Policy Pre-Flight](https://stephanbaum.github.io/skillvault-store/meta-ads-ai-agent-skills/) — 9 curated skills
 - [SEO & AI Search (GEO) Agent Skills — ChatGPT Citations & AI Overview Gaps](https://stephanbaum.github.io/skillvault-store/seo-geo-ai-search-skills/) — 7 curated skills
 - [DevOps, Security & Formal Verification AI Skills — Stripe, Supabase, TLA+, SOC 2](https://stephanbaum.github.io/skillvault-store/devops-security-ai-skills/) — 13 curated skills
@@ -41,7 +42,7 @@
 - [Academic Writing, Citation, MATLAB & Lean 4 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/academic-research-ai-skills/) — 12 curated skills
 - [Replace $600/mo in SaaS Subscriptions with One-Time $49 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/replace-saas-subscriptions/) — 9 curated skills
 
-## Individual AI Agent Skills (103)
+## Individual AI Agent Skills (108)
 
 - [Lead Audit Sniper — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/lead-audit-sniper/) (Sales & Lead Gen, $9.99) — Buy: https://whop.com/checkout/plan_i2Xmh4oyC2J8C
 - [Value Equation Offer Architecture & CLOSER Sales OS — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/hormozi-sales-playbook/) (Sales & Lead Gen, $4.99) — Buy: https://whop.com/checkout/plan_up7E9JeMGfsTw
@@ -146,3 +147,8 @@
 - [Social Authority Frameworks: AIDA, STAR, SCQA & HEAR — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/social-authority-content-framework-router/) (Marketing & Creative, $4.99) — Buy: https://whop.com/checkout/plan_wjSBtlnGO0Rme
 - [Scope Lock: Brief & Prompt Triage — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/scope-lock-brief-triage/) (Productivity & Ops, $4.99) — Buy: https://whop.com/checkout/plan_iKPS737hl8ufU
 - [TLA+ Spec Auditor & TLC Trace Decoder — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/tla-plus-model-checking-helper/) (Code Quality & Testing, $2.99) — Buy: https://whop.com/checkout/plan_k17iZLBOaQsEJ
+- [Novel & Book Editorial Publishing Studio (Pitch to EPUB/KDP) — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/novel-publishing-editorial-studio/) (Writing & Content, $19.00) — Buy: https://whop.com/checkout/plan_9NEqIDqpNOxuO
+- [Webpage to Native Elementor Pro JSON Template Cloner — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/webpage-to-elementor-json-cloner/) (Frontend & Web Apps, $12.99) — Buy: https://whop.com/checkout/plan_MYvfjaX6DoAsJ
+- [LLM Fine-Tuning & Eval Prompt Dataset Builder (JSONL) — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/llm-eval-dataset-builder/) (LLM Ops & Testing, $12.99) — Buy: https://whop.com/checkout/plan_viO2FMhtgbBv0
+- [Blameless SRE Incident Postmortem & Timeline Engine — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/sre-incident-postmortem-engine/) (DevOps & Cloud, $9.99) — Buy: https://whop.com/checkout/plan_IHCQKuk3CBzNw
+- [Causal Timeline & Multi-Document Event Forensics Engine — AI Agent Skill](https://stephanbaum.github.io/skillvault-store/skills/causal-timeline-forensics-engine/) (Research & Analysis, $14.99) — Buy: https://whop.com/checkout/plan_ESKBgtckWjad4
