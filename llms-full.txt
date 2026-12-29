@@ -12,134 +12,154 @@
 ### Agency Growth & High-Ticket Sales Pack (6 Skills) — AI Agent Skill Pack ($14.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/agency-growth-pack/
 - Buy Now: https://whop.com/checkout/plan_wia6MuVpUFaMb?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=agency-growth-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_MlrBxdU9Y2vZbwlD7dxM4XRI4hwfHZS7dXGHB2aUj8F
 - Summary: Find weak prospect websites, spy on Meta ads, uncover SEO/AI Overview gaps, close high-ticket retainers, spin up ad creatives, and mine Reddit/SERP niches.
 - Tags: agency, growth, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Executive Ops, Legal, Strategy & Compliance Pack (6 Skills) ($14.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/executive-ops-pack/
 - Buy Now: https://whop.com/checkout/plan_jPnrEkh9usRE3?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=executive-ops-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_jybqP3Gicy3EShmsqjEB1YWP3MAc6iQsszG0R1xabuK
 - Summary: Automate SOC 2 CC6-CC9 evidence packets, EU/US KYB registry checks, Vaquill US statutory & contract redlines, MECE/SCQA executive strategy trees, corporate…
 - Tags: executive, ops, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Creator, 3D & E-Commerce Studio Pack (4 Skills) — AI Agent Skill Pack ($12.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/creator-ecom-studio-pack/
 - Buy Now: https://whop.com/checkout/plan_AEOKzHQYRmt59?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=creator-ecom-studio-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_2abT45lXIDe5Q3Se5rlmDWubwZ8TkUzcTmQu33wz41s
 - Summary: Product URL to UGC ad kits, concept-to-GLB 3D web assets, multilingual voice dubbing, and Amazon/DTC price-band spy.
 - Tags: creator, ecom, studio, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Famous YouTuber & Creator Titans AAA Pack (7 Skills) — AI Agent Skill Pack ($14.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/creator-titans-pack/
 - Buy Now: https://whop.com/checkout/plan_Pi8dB1xzt7W1b?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=creator-titans-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_eOv6zo5ov8b3mtSgiqolVKXTZlDfBKG0DsSZ70KrOhL
 - Summary: Chris Do Value Pricing, Huberman Lab Protocol, MrBeast Retention Handbook, MKBHD Critique & Tokens, Dan Koe Flywheel, Greg Isenberg ACP, and Hormozi $100M…
 - Tags: creator, titans, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Meta Ads Full-Stack Mastery Pack (9 Skills) — AI Agent Skill Pack ($14.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/meta-ads-mastery-pack/
 - Buy Now: https://whop.com/checkout/plan_3SbVSrWM4dE93?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=meta-ads-mastery-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_u2oIUt1VfiJaRF86lhCECrEjeQsCmmMwVq4lm2yaPb3
 - Summary: Complete Meta Ads operating suite: Competitor Spy, Policy Pre-Flight, Funnel Teardown, Video Hook Deconstructor, ROAS/Fatigue Auditor, Pixel/CAPI + UTM…
 - Tags: meta, ads, mastery, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### High-Demand Growth, Creative & Outbound Pack (4 Skills) — AI Agent Skill Pack ($9.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/growth-conversion-pack/
 - Buy Now: https://whop.com/checkout/plan_k0OTmaGgEsjTR?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=growth-conversion-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_31MDkVp99eikL5KldFgKjhTEFr5dotuZX7ecw1miJaP
 - Summary: Meta Ads Agency Suite, No-API-Key Product Photo Studio, Anti-AI-Slop CRO Rewriter, and B2B Signal Cold Outreach Machine.
 - Tags: growth, conversion, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Developer Production Clinic Trio (3 Skills) — AI Agent Skill Pack ($6.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/dev-clinic-trio-pack/
 - Buy Now: https://whop.com/checkout/plan_3plggAxG0UfTW?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=dev-clinic-trio-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_numPb6QRG6ECJgDBFu1DN2e3XFzbjhK983JuB3rB5sV
 - Summary: Fix silent revenue leaks in Stripe Webhooks, lock down Supabase/Postgres RLS leaks, and eliminate flaky Playwright CI tests.
 - Tags: dev, clinic, trio, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Single-Tool High-Demand Snipers Pack (3 Skills) — AI Agent Skill Pack ($7.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/single-tool-snipers-pack/
 - Buy Now: https://whop.com/checkout/plan_DznJOAvRlC0T9?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=single-tool-snipers-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_Sqt3trHF2cd6CLKgIznuR64SH862tZI94nhIy1ifAEM
 - Summary: One tool, one job: ChatGPT Brand Citation & AI Share-of-Voice Auditor, Shopify Competitor Catalog Spy, and YouTube Transcript to Viral Shorts Extractor.
 - Tags: single, tool, snipers, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Iconic Founder & Copy Playbooks Vol. 2 (3 Skills) — AI Agent Skill Pack ($9.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/founder-playbooks-vol2-pack/
 - Buy Now: https://whop.com/checkout/plan_Edy8q6JGNtYFO?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=founder-playbooks-vol2-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_t8gwo3zxaoTRxOOlqstyC5hW9KZLWdZVOefgZ0KQuxw
 - Summary: Pieter Levels MAKE 7-Day Micro-SaaS Scope Cutter, April Dunford Obviously Awesome Positioning OS, and David Ogilvy Direct-Response Copy Clinic OS.
 - Tags: founder, playbooks, vol2, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Wealth Legends Personal Finance & Investing Advisors (4 Skills) ($19.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-advisory-pack/
 - Buy Now: https://whop.com/checkout/plan_teOKHP8QsdQwL?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=wealth-legends-advisory-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_aygsJWt3fMtrPM7t1lQrhrOpMx6Ytto2sM0HU13kTvO
 - Summary: Warren Buffett 20-Slot Punch Card DCF, Rich Dad Cashflow Quadrant & Rat Race Exit, The Power Law & Zero-to-One Bet Advisor, and Psychology of Money…
 - Tags: wealth, legends, advisory, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Wealth Legends Finance & Strategy Advisors Vol. 2 (5 Skills) ($22.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-vol2-pack/
 - Buy Now: https://whop.com/checkout/plan_XFFBa52nllYcf?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=wealth-legends-vol2-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_UWj8b8RAJJbK4A9Bjb729A6bTjPHuz03BqR2y3oAuRV
 - Summary: Ray Dalio All-Weather & Debt Cycles, Charlie Munger Inversion & 25 Biases, Rich Life Conscious Spending OS, Naval Leverage & Equity, and Nassim Taleb…
 - Tags: wealth, legends, vol2, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Wealth Legends Complete Vault — 9 Advisors + Board (10 Skills) ($24.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/wealth-legends-complete-9-pack/
 - Buy Now: https://whop.com/checkout/plan_YTemyGFUFTFDg?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=wealth-legends-complete-9-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_k3eKYjW75lsCjYJgcYhs5ebqg6sclidus8lGc2GZtjN
 - Summary: Complete 10-skill wealth library: Wealth Legends Board of 9 Advisors plus Buffett, Rich Dad, Power Law, Psychology of Money, Dalio, Munger, Rich Life,…
 - Tags: wealth, legends, complete, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Viral Creator, Video & Sponsorship Pack (5 Skills) — AI Agent Skill Pack ($12.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/viral-creator-media-pack/
 - Buy Now: https://whop.com/checkout/plan_UenG8WikNOXz9?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=viral-creator-media-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_OgcxBFKL1RClbcthqtH0m4HJZ2JOt5UXKi2i03nrIi6
 - Summary: TikTok Ad Library Spy, Kinetic 9:16 ASS Captions, Pure-Node WAV SFX Pack Studio, Self-Recording HTML5 Chart Race Video Maker, and Influencer Finder & Pitch…
 - Tags: viral, creator, media, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Viral Builders, Roblox, Carousels & n8n Pack (5 Skills) — AI Agent Skill Pack ($14.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/viral-builders-automation-pack/
 - Buy Now: https://whop.com/checkout/plan_MyuHf2e8cI2mo?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=viral-builders-automation-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_1nW6On6pGGtz98oiW8aHnfmvF373NWnG269u53yilLh
 - Summary: AI Draft & Pitch Deck Fact-Checker (Free), Roblox Luau Anti-Exploit Auditor, LinkedIn & Instagram Carousel Studio (PDF + PNG), Interactive Product Demo Tour…
 - Tags: viral, builders, automation, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### SkillVault Complete All-Access Vault (All 111 Skills) — AI Agent Skill Pack ($49.00)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/skillvault-all-access/
 - Buy Now: https://whop.com/checkout/plan_boiAdv3XEcCXl?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=skillvault-all-access
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_1BKsqioiqMmsINhccwRiibYoxNoz52o8u9nXZ0YsGuS
 - Summary: Every paid & free SkillVault agent skill with dual-mode BYOK/.env runners, deterministic Node/Python scripts, and lifetime v1 updates.
 - Tags: skillvault, all, access, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Pro Engineering, Editorial & AI Ops 5-Pack (5-in-1) — AI Agent Skill Pack ($29.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/high-ticket-pro-workflows-pack/
 - Buy Now: https://whop.com/checkout/plan_IJP3wHeXY4WOU?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=high-ticket-pro-workflows-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_oPHrDnqJrPLcgYl4kM0xELr5D7a1BKTcAmgcl0ViKnW
 - Summary: Five high-demand production skills in one bundle: Novel Editorial Publishing Studio, Webpage to Elementor Pro JSON Cloner, LLM Eval Dataset Builder,…
 - Tags: high, ticket, pro, workflows, pack, ai-agent-bundle, claude-code-skills, cursor-skills
 
 ### Blood Lang Systems, Security & Verify Suite (3-in-1) — AI Agent Skill Pack ($14.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/blood-lang-systems-pack/
 - Buy Now: https://whop.com/checkout/plan_RDbLKnj93lZJc?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=blood-lang-systems-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_dvw5vhzgMZwzQ1swXAoPS508OZkHLAJ8ReBDJ2IO1qT
 - Summary: Complete Blood v0.0.25 engineering stack: Idiom & Rust-to-Blood Auditor (Free), Effects/Caps/Pre-Alpha Security Auditor, and Verify/Property/Deterministic…
 - Tags: blood, lang, systems, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Academic Writing & Evidence Suite (5-in-1) — AI Agent Skill Pack ($16.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/academic-writing-evidence-pack/
 - Buy Now: https://whop.com/checkout/plan_8QqnYKn27egRe?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=academic-writing-evidence-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_aVc5A78k5BiqhA7gGjyLFSydnY0ySsN1JQQdp2ZEsab
 - Summary: Complete scholarly stack: Academic Prose Clarity Editor (Free), Quote & Citation Standards Checker (Free), Primary Source Facts Researcher, Argumentation…
 - Tags: academic, writing, evidence, pack, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 ### Academic STEM Formulas, Thesis Visuals & Lean 4 Pack (6-in-1) ($19.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/stem-formulas-visuals-lean-pack/
 - Buy Now: https://whop.com/checkout/plan_wCzyue5G2cEis?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=stem-formulas-visuals-lean-pack
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_KsJ9vRIUX2WIzWqwKR8uc3FVYr50zT8s3zBor0Uj7y8
 - Summary: MATLAB-to-LaTeX Bridge (Free), Formula Verifier & SI Unit Auditor, Didactic Chart Blueprint (Free), SVG/MATLAB/pgfplots Thesis Figure Studio, Lean 4 Claim…
 - Tags: stem, formulas, visuals, lean, pack, ai-agent-bundle, claude-code-skills, cursor-skills
 
 ### Academic Writing, STEM Formulas, Figures & Lean 4 (11-in-1) ($29.99)
 - URL: https://stephanbaum.github.io/skillvault-store/bundles/academic-thesis-master-suite/
 - Buy Now: https://whop.com/checkout/plan_J3e4LehcMxkYf?utm_source=skillvault-store&utm_medium=bundle-page&utm_campaign=academic-thesis-master-suite
+- Polar Checkout (EU VAT): https://buy.polar.sh/polar_cl_myNltk0fUkC2n6nzUuP9mFXXkinViJYtXFcwt4D1V0H
 - Summary: All 5 academic writing & evidence skills plus all 6 STEM formula, SI unit audit, didactic SVG/MATLAB figure, sweep plot, and Lean 4 formal rigor skills.
 - Tags: academic, thesis, master, suite, ai-agent-bundle, claude-code-skills, cursor-skills, skill-md
 
 
 ## High-Intent Guides & Category Pages
 
-- [Best Claude Code Skills (2026) — 103 Production SKILL.md Workflows](https://stephanbaum.github.io/skillvault-store/best-claude-code-skills/) — Compare the best production-ready Claude Code skills for SEO, Meta Ads, Stripe/Supabase security, TLA+, academic writing & wealth strategy — with deterministic local scripts and zero subscriptions.
+- [Best Claude Code Skills (2026) — 111 Production SKILL.md Workflows](https://stephanbaum.github.io/skillvault-store/best-claude-code-skills/) — Compare the best production-ready Claude Code skills for SEO, Meta Ads, Stripe/Supabase security, TLA+, academic writing & wealth strategy — with deterministic local scripts and zero subscriptions.
 - [Best Cursor AI Agent Skills — Deterministic Local Scripts & Zero Lock-In](https://stephanbaum.github.io/skillvault-store/best-cursor-agent-skills/) — Upgrade Cursor with deterministic Node.js and Python agent skills for codebase mapping, Playwright flake fixes, Supabase RLS audits, Stripe webhooks, and growth workflows.
 - [Meta Ads AI Agent Skills — Competitor Spy, ROAS Audit & Policy Pre-Flight](https://stephanbaum.github.io/skillvault-store/meta-ads-ai-agent-skills/) — Automate Facebook & Instagram ad spying, 28-rule policy compliance checks, ROAS & creative fatigue audits, CAPI/UTM checks, and client agency reports with zero monthly SaaS fees.
 - [SEO & AI Search (GEO) Agent Skills — ChatGPT Citations & AI Overview Gaps](https://stephanbaum.github.io/skillvault-store/seo-geo-ai-search-skills/) — Audit all 5 SEO + GEO pillars, detect robots.txt AI crawler blocks, reverse-engineer Google AI Overview gaps, and check ChatGPT brand citations without $129/mo suites.
 - [DevOps, Security & Formal Verification AI Skills — Stripe, Supabase, TLA+, SOC 2](https://stephanbaum.github.io/skillvault-store/devops-security-ai-skills/) — Lock down Supabase RLS leaks, audit Stripe billing webhooks, eliminate flaky Playwright tests, verify TLA+ specs, audit Blood Lang code, and collect SOC 2 evidence deterministically.
 - [Wealth Legends & Portfolio Risk AI Advisors — Buffett, Munger, Dalio, Taleb](https://stephanbaum.github.io/skillvault-store/wealth-investing-ai-advisors/) — Run disciplined investing, margin-of-safety, debt-cycle, barbell risk, and fee-drag audits modeled on Buffett, Munger, Dalio, Taleb, Lynch, Graham, Marks, Naval & Ramit.
 - [Academic Writing, Citation, MATLAB & Lean 4 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/academic-research-ai-skills/) — Tighten academic prose with zero citation drift, audit APA/MLA/Chicago/IEEE quotes, verify MATLAB dimensional units, build didactic thesis figures, and check Lean 4 proof rigor.
-- [Replace $600/mo in SaaS Subscriptions with One-Time $49 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/replace-saas-subscriptions/) — Stop paying monthly for SEO suites, ad spy tools, CRO agencies, and compliance checklists. Buy 103 deterministic SKILL.md workflows once and own them forever.
+- [Replace $600/mo in SaaS Subscriptions with One-Time $49 AI Agent Skills](https://stephanbaum.github.io/skillvault-store/replace-saas-subscriptions/) — Stop paying monthly for SEO suites, ad spy tools, CRO agencies, and compliance checklists. Buy 111 deterministic SKILL.md workflows once and own them forever.
 
 ## Individual AI Agent Skills (111)
 

@@ -32,7 +32,7 @@
 
 ## High-Intent Guides & Category Pages
 
-- [Best Claude Code Skills (2026) — 103 Production SKILL.md Workflows](https://stephanbaum.github.io/skillvault-store/best-claude-code-skills/) — 12 curated skills
+- [Best Claude Code Skills (2026) — 111 Production SKILL.md Workflows](https://stephanbaum.github.io/skillvault-store/best-claude-code-skills/) — 12 curated skills
 - [Best Cursor AI Agent Skills — Deterministic Local Scripts & Zero Lock-In](https://stephanbaum.github.io/skillvault-store/best-cursor-agent-skills/) — 19 curated skills
 - [Meta Ads AI Agent Skills — Competitor Spy, ROAS Audit & Policy Pre-Flight](https://stephanbaum.github.io/skillvault-store/meta-ads-ai-agent-skills/) — 9 curated skills
 - [SEO & AI Search (GEO) Agent Skills — ChatGPT Citations & AI Overview Gaps](https://stephanbaum.github.io/skillvault-store/seo-geo-ai-search-skills/) — 7 curated skills
